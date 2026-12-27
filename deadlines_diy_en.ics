@@ -14,8 +14,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2023 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20230626T235959
 DTEND;TZID="UTC-12:00":20230627T000059
-DTSTAMP:20261226T065947Z
-UID:392c9c25-c019-4e31-97c0-e0384e63bfbc
+DTSTAMP:20261227T065255Z
+UID:873057ef-f4d5-4f52-949f-afd501e91c9d
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: November 26-29\, 2023\n📍 Location: Bei
  jing\, China\n⏰ Original Deadline (AoE): 2023-06-26 23:59:59\nCategory: 
@@ -28,8 +28,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2023 Paper Deadline
 DTSTART;TZID="UTC-12:00":20230703T235959
 DTEND;TZID="UTC-12:00":20230704T000059
-DTSTAMP:20261226T065947Z
-UID:617018ee-c89e-4549-8ce1-1a819391bc6d
+DTSTAMP:20261227T065255Z
+UID:1b6f294c-a48a-478a-b7cf-f6afac126428
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: November 26-29\, 2023\n📍 Location: Bei
  jing\, China\n⏰ Original Deadline (AoE): 2023-07-03 23:59:59\nCategory: 
@@ -42,8 +42,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2023 Decision Notification
 DTSTART;TZID="UTC-12:00":20230910T235959
 DTEND;TZID="UTC-12:00":20230911T000059
-DTSTAMP:20261226T065947Z
-UID:ef83e6bc-6c09-4933-90cd-b91eadc9124b
+DTSTAMP:20261227T065255Z
+UID:4459a3c7-5a08-4ace-8a4e-55b234aa405a
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: November 26-29\, 2023\n📍 Location: Bei
  jing\, China\n⏰ Original Deadline (AoE): 2023-09-10 23:59:59\nCategory: 
@@ -56,8 +56,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2024 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20240701T235959
 DTEND;TZID="UTC-12:00":20240702T000059
-DTSTAMP:20261226T065947Z
-UID:e4ddc9f1-7682-4bc0-8b5a-cdc70569d113
+DTSTAMP:20261227T065255Z
+UID:38b08b15-546f-4f31-b045-e7ffa68026f7
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 9-12\, 2024\n📍 Location: Toky
  o\, Japan\n⏰ Original Deadline (AoE): 2024-07-01 23:59:59\nCategory: 数
@@ -70,8 +70,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2024 Paper Deadline
 DTSTART;TZID="UTC-12:00":20240710T235959
 DTEND;TZID="UTC-12:00":20240711T000059
-DTSTAMP:20261226T065947Z
-UID:2149f6f2-9fcc-40ac-8074-0ad96290594b
+DTSTAMP:20261227T065255Z
+UID:90a8736f-4e7f-4c69-aea8-590c48442420
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 9-12\, 2024\n📍 Location: Toky
  o\, Japan\n⏰ Original Deadline (AoE): 2024-07-10 23:59:59\nCategory: 数
@@ -84,8 +84,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2024 Decision Notification
 DTSTART;TZID="UTC-12:00":20240923T235959
 DTEND;TZID="UTC-12:00":20240924T000059
-DTSTAMP:20261226T065947Z
-UID:4af389d2-8cad-4a11-91d0-c9cec72fe737
+DTSTAMP:20261227T065255Z
+UID:b6ad9bc7-ebbb-43ec-901c-d1688d9037d6
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 9-12\, 2024\n📍 Location: Toky
  o\, Japan\n⏰ Original Deadline (AoE): 2024-09-23 23:59:59\nCategory: 数
@@ -98,8 +98,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2025 Abstract Deadline [Extended deadlines]
 DTSTART;TZID="UTC-12:00":20250715T235959
 DTEND;TZID="UTC-12:00":20250716T000059
-DTSTAMP:20261226T065947Z
-UID:4146d043-d98f-4129-ac89-dd6bce9ffb9f
+DTSTAMP:20261227T065255Z
+UID:fb89b53e-74ff-482c-8fd6-d7381bb0769a
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 7-10\, 2025\n📍 Location: Xi'a
  n\, China\n⏰ Original Deadline (AoE): 2025-07-15 23:59:59\nCategory: 数
@@ -112,8 +112,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2025 Paper Deadline [Extended deadlines]
 DTSTART;TZID="UTC-12:00":20250722T235959
 DTEND;TZID="UTC-12:00":20250723T000059
-DTSTAMP:20261226T065947Z
-UID:8ec94161-d0bc-471a-bbb7-43e9304dfac2
+DTSTAMP:20261227T065255Z
+UID:a6833e90-0e35-46fb-a5ee-e34b8ae322a4
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 7-10\, 2025\n📍 Location: Xi'a
  n\, China\n⏰ Original Deadline (AoE): 2025-07-22 23:59:59\nCategory: 数
@@ -126,8 +126,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2025 Decision Notification [Extended deadlines]
 DTSTART;TZID="UTC-12:00":20250912T235959
 DTEND;TZID="UTC-12:00":20250913T000059
-DTSTAMP:20261226T065947Z
-UID:8090ad74-a628-4de5-8bd1-1a19f3bf16e8
+DTSTAMP:20261227T065255Z
+UID:b3dbb62e-e315-415a-b500-ebdc9b20a43c
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 7-10\, 2025\n📍 Location: Xi'a
  n\, China\n⏰ Original Deadline (AoE): 2025-09-12 23:59:59\nCategory: 数
@@ -140,8 +140,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2026 Abstract Deadline [Extended deadlines]
 DTSTART;TZID="UTC-12:00":20260722T235959
 DTEND;TZID="UTC-12:00":20260723T000059
-DTSTAMP:20261226T065947Z
-UID:39a7fef2-28ef-477c-9be4-f53c56d44efe
+DTSTAMP:20261227T065255Z
+UID:b9985471-7142-4915-9516-3070020a2b2e
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 13-15\, 2026\n📍 Location: Sin
  gapore\n⏰ Original Deadline (AoE): 2026-07-22 23:59:59\nCategory: 数据
@@ -154,8 +154,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2026 Paper Deadline [Extended deadlines]
 DTSTART;TZID="UTC-12:00":20260729T235959
 DTEND;TZID="UTC-12:00":20260730T000059
-DTSTAMP:20261226T065947Z
-UID:c6af6f7f-1933-4ef4-b02f-1aeb07616893
+DTSTAMP:20261227T065255Z
+UID:f63cd41c-b1c7-4f59-9a07-81f56a313910
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 13-15\, 2026\n📍 Location: Sin
  gapore\n⏰ Original Deadline (AoE): 2026-07-29 23:59:59\nCategory: 数据
@@ -168,8 +168,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR-AP 2026 Decision Notification [Extended deadlines]
 DTSTART;TZID="UTC-12:00":20260923T235959
 DTEND;TZID="UTC-12:00":20260924T000059
-DTSTAMP:20261226T065947Z
-UID:109621fc-f6ff-483b-b846-652df7a4cd50
+DTSTAMP:20261227T065255Z
+UID:065c2036-5ac6-46e6-942e-1b332c8a8b5b
 DESCRIPTION:International ACM SIGIR Conference on Information Retrieval in
   the Asia Pacific\n🗓️ Date: December 13-15\, 2026\n📍 Location: Sin
  gapore\n⏰ Original Deadline (AoE): 2026-09-23 23:59:59\nCategory: 数据
@@ -182,8 +182,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20210208T235959
 DTEND;TZID="UTC-12:00":20210209T000059
-DTSTAMP:20261226T065947Z
-UID:0d1ccd2e-901e-4742-8551-53ed01e34471
+DTSTAMP:20261227T065255Z
+UID:80a7bba4-0857-4b0c-a03f-5e91719edaed
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  14-18\, 2021\n📍 Location: Online\n⏰ Original Deadline (AoE): 2021-02-
  08 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (DB)\nCCF A\, C
@@ -196,8 +196,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2022 Paper Deadline
 DTSTART;TZID="UTC-12:00":20220210T235959
 DTEND;TZID="UTC-12:00":20220211T000059
-DTSTAMP:20261226T065947Z
-UID:a4a694e3-f820-4d0a-b7a6-b8a11c164070
+DTSTAMP:20261227T065255Z
+UID:a9a66bb7-f874-44d1-a95c-a2c31865db99
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  15-18\, 2022\n📍 Location: Washington DC Convention Center\, USA\n⏰ Or
  iginal Deadline (AoE): 2022-02-10 23:59:59\nCategory: 数据库/数据挖
@@ -210,8 +210,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2023 Paper Deadline
 DTSTART;TZID="UTC-12:00":20230202T235959
 DTEND;TZID="UTC-12:00":20230203T000059
-DTSTAMP:20261226T065947Z
-UID:f52a9a71-a217-43e9-8b4a-2dd15994b712
+DTSTAMP:20261227T065255Z
+UID:75408367-842b-4a9a-b3cd-1c674f35684b
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  7-10\, 2023\n📍 Location: Long Beach Convention & Entertainment Center\,
   USA\n⏰ Original Deadline (AoE): 2023-02-02 23:59:59\nCategory: 数据
@@ -225,8 +225,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2024 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20240201T235959
 DTEND;TZID="UTC-12:00":20240202T000059
-DTSTAMP:20261226T065947Z
-UID:60220737-8981-4478-a32e-265503ccff99
+DTSTAMP:20261227T065255Z
+UID:da399bbe-8e74-4981-83ce-780cc0d7dab4
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  25-29\, 2024\n📍 Location: Barcelona\, Spain\n⏰ Original Deadline (AoE
  ): 2024-02-01 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (DB)
@@ -239,8 +239,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2024 Paper Deadline
 DTSTART;TZID="UTC-12:00":20240208T235959
 DTEND;TZID="UTC-12:00":20240209T000059
-DTSTAMP:20261226T065947Z
-UID:d5931d5a-5e16-4a85-8616-8476f8c53728
+DTSTAMP:20261227T065255Z
+UID:43da8f85-49de-4ad1-8b27-a21b8e51c08c
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  25-29\, 2024\n📍 Location: Barcelona\, Spain\n⏰ Original Deadline (AoE
  ): 2024-02-08 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (DB)
@@ -253,8 +253,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2025 Abstract Deadline [first round]
 DTSTART;TZID="UTC-12:00":20240801T235959
 DTEND;TZID="UTC-12:00":20240802T000059
-DTSTAMP:20261226T065947Z
-UID:cec77759-5389-4b3a-a326-aed26a551ee0
+DTSTAMP:20261227T065255Z
+UID:a2397db4-1646-4b53-8685-5b5e92a2ffe7
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  3-7\, 2025\n📍 Location: Toronto\, ON\, Canada\n⏰ Original Deadline (A
  oE): 2024-08-01 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (D
@@ -267,8 +267,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2025 Paper Deadline [first round]
 DTSTART;TZID="UTC-12:00":20240808T235959
 DTEND;TZID="UTC-12:00":20240809T000059
-DTSTAMP:20261226T065947Z
-UID:bdc34a35-5d4c-4369-8321-ed77795f16f9
+DTSTAMP:20261227T065255Z
+UID:f1a4591f-6d3a-4302-ba4d-236a44d584c0
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  3-7\, 2025\n📍 Location: Toronto\, ON\, Canada\n⏰ Original Deadline (A
  oE): 2024-08-08 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (D
@@ -281,8 +281,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2025 Abstract Deadline [second round]
 DTSTART;TZID="UTC-12:00":20250203T235959
 DTEND;TZID="UTC-12:00":20250204T000059
-DTSTAMP:20261226T065947Z
-UID:cfa495fe-8d23-4eed-8934-1adfe1fdcae8
+DTSTAMP:20261227T065255Z
+UID:c65410a7-d731-4920-8ce3-2a71ea8e70a9
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  3-7\, 2025\n📍 Location: Toronto\, ON\, Canada\n⏰ Original Deadline (A
  oE): 2025-02-03 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (D
@@ -295,8 +295,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2025 Paper Deadline [second round]
 DTSTART;TZID="UTC-12:00":20250210T235959
 DTEND;TZID="UTC-12:00":20250211T000059
-DTSTAMP:20261226T065947Z
-UID:576c6d60-7038-4a0e-bae3-7e7c8d8d6d6c
+DTSTAMP:20261227T065255Z
+UID:067c6279-0939-461f-bc96-00fd2b38ba72
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  3-7\, 2025\n📍 Location: Toronto\, ON\, Canada\n⏰ Original Deadline (A
  oE): 2025-02-10 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (D
@@ -309,8 +309,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2026 Abstract Deadline [first round]
 DTSTART;TZID="UTC-12:00":20250724T235959
 DTEND;TZID="UTC-12:00":20250725T000059
-DTSTAMP:20261226T065947Z
-UID:814bf48a-bf54-47d8-b1fa-9f1c8beea411
+DTSTAMP:20261227T065255Z
+UID:f88c5216-9e45-4c7f-86a2-081a68584fe2
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  10-13\, 2026\n📍 Location: Jeju\, Korea\n⏰ Original Deadline (AoE): 20
  25-07-24 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (DB)\nCCF
@@ -323,8 +323,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2026 Paper Deadline [first round]
 DTSTART;TZID="UTC-12:00":20250731T235959
 DTEND;TZID="UTC-12:00":20250801T000059
-DTSTAMP:20261226T065947Z
-UID:4623843b-055e-4742-a60d-338fd2f31f87
+DTSTAMP:20261227T065255Z
+UID:545a723d-0e12-471f-8b52-a02838686ec6
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  10-13\, 2026\n📍 Location: Jeju\, Korea\n⏰ Original Deadline (AoE): 20
  25-07-31 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (DB)\nCCF
@@ -337,8 +337,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2026 Abstract Deadline [second round]
 DTSTART;TZID="UTC-12:00":20260201T235959
 DTEND;TZID="UTC-12:00":20260202T000059
-DTSTAMP:20261226T065947Z
-UID:2dbaac72-e2e2-4e85-8af2-ccd6265dbfe9
+DTSTAMP:20261227T065255Z
+UID:9ef7aad4-4fbe-497a-8d6b-937bb1093db4
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  10-13\, 2026\n📍 Location: Jeju\, Korea\n⏰ Original Deadline (AoE): 20
  26-02-01 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (DB)\nCCF
@@ -351,8 +351,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2026 Paper Deadline [second round]
 DTSTART;TZID="UTC-12:00":20260208T235959
 DTEND;TZID="UTC-12:00":20260209T000059
-DTSTAMP:20261226T065947Z
-UID:4013f217-4977-4fce-a757-94e2c5e1361b
+DTSTAMP:20261227T065255Z
+UID:21162091-160c-473f-8bf4-40619d707614
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  10-13\, 2026\n📍 Location: Jeju\, Korea\n⏰ Original Deadline (AoE): 20
  26-02-08 23:59:59\nCategory: 数据库/数据挖掘/内容检索 (DB)\nCCF
@@ -365,8 +365,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2027 Abstract Deadline [1st round of 2 total rounds]
 DTSTART;TZID="UTC-12:00":20260719T235959
 DTEND;TZID="UTC-12:00":20260720T000059
-DTSTAMP:20261226T065947Z
-UID:290fcb8f-0450-4058-be3f-f4278e6a398e
+DTSTAMP:20261227T065255Z
+UID:0a1f63c7-6dad-413d-9642-5c390a046068
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  1-5\, 2027\n📍 Location: San Jose\, California\, USA\n⏰ Original Deadl
  ine (AoE): 2026-07-19 23:59:59\nCategory: 数据库/数据挖掘/内容检
@@ -379,8 +379,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2027 Paper Deadline [1st round of 2 total rounds]
 DTSTART;TZID="UTC-12:00":20260726T235959
 DTEND;TZID="UTC-12:00":20260727T000059
-DTSTAMP:20261226T065947Z
-UID:209834e1-e7f0-4eef-a318-fbc257a5ab75
+DTSTAMP:20261227T065255Z
+UID:8800a1c8-34fd-4d39-a832-4f7310687560
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  1-5\, 2027\n📍 Location: San Jose\, California\, USA\n⏰ Original Deadl
  ine (AoE): 2026-07-26 23:59:59\nCategory: 数据库/数据挖掘/内容检
@@ -393,8 +393,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2027 Rebuttal Deadline [1st round of 2 total rounds]
 DTSTART;TZID="UTC-12:00":20261013T235959
 DTEND;TZID="UTC-12:00":20261014T000059
-DTSTAMP:20261226T065947Z
-UID:84b68689-9953-4353-8e30-7e3817672933
+DTSTAMP:20261227T065255Z
+UID:a0dcc54d-82a8-4d1c-bde1-6cdb3a7588b8
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  1-5\, 2027\n📍 Location: San Jose\, California\, USA\n⏰ Original Deadl
  ine (AoE): 2026-10-13 23:59:59\nCategory: 数据库/数据挖掘/内容检
@@ -407,8 +407,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2027 Decision Notification [1st round of 2 total rounds]
 DTSTART;TZID="UTC-12:00":20261114T235959
 DTEND;TZID="UTC-12:00":20261115T000059
-DTSTAMP:20261226T065947Z
-UID:8087f130-a068-46c1-9302-6e5ed74265f0
+DTSTAMP:20261227T065255Z
+UID:ca2eebe2-4b10-4dee-835f-3ba59626ba03
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  1-5\, 2027\n📍 Location: San Jose\, California\, USA\n⏰ Original Deadl
  ine (AoE): 2026-11-14 23:59:59\nCategory: 数据库/数据挖掘/内容检
@@ -421,8 +421,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2027 Abstract Deadline [2nd round of 2 total rounds]
 DTSTART;TZID="UTC-12:00":20270118T235959
 DTEND;TZID="UTC-12:00":20270119T000059
-DTSTAMP:20261226T065947Z
-UID:eb798b69-4516-42f9-a2cf-6dfecff97dc3
+DTSTAMP:20261227T065255Z
+UID:eab8e8d8-0bc7-4f4e-96b0-9ee8e289af04
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  1-5\, 2027\n📍 Location: San Jose\, California\, USA\n⏰ Original Deadl
  ine (AoE): 2027-01-18 23:59:59\nCategory: 数据库/数据挖掘/内容检
@@ -435,8 +435,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2027 Paper Deadline [2nd round of 2 total rounds]
 DTSTART;TZID="UTC-12:00":20270125T235959
 DTEND;TZID="UTC-12:00":20270126T000059
-DTSTAMP:20261226T065947Z
-UID:c7bce740-d7b8-4a58-a19d-cb9660c25dd7
+DTSTAMP:20261227T065255Z
+UID:e3915000-ea15-4ea6-bf18-708b0df5dbc3
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  1-5\, 2027\n📍 Location: San Jose\, California\, USA\n⏰ Original Deadl
  ine (AoE): 2027-01-25 23:59:59\nCategory: 数据库/数据挖掘/内容检
@@ -449,8 +449,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2027 Rebuttal Deadline [2nd round of 2 total rounds]
 DTSTART;TZID="UTC-12:00":20270404T235959
 DTEND;TZID="UTC-12:00":20270405T000059
-DTSTAMP:20261226T065947Z
-UID:648b76f1-2a0b-4e2f-8dc5-7f97622742f3
+DTSTAMP:20261227T065255Z
+UID:16e33675-eda7-4f02-a65d-51509b04356c
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  1-5\, 2027\n📍 Location: San Jose\, California\, USA\n⏰ Original Deadl
  ine (AoE): 2027-04-04 23:59:59\nCategory: 数据库/数据挖掘/内容检
@@ -463,8 +463,8 @@ BEGIN:VEVENT
 SUMMARY:SIGKDD 2027 Decision Notification [2nd round of 2 total rounds]
 DTSTART;TZID="UTC-12:00":20270503T235959
 DTEND;TZID="UTC-12:00":20270504T000059
-DTSTAMP:20261226T065947Z
-UID:3cd25639-7186-40a3-bd5f-52f1f974ef22
+DTSTAMP:20261227T065255Z
+UID:834fe238-2b5f-4552-939d-00a6660427ae
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\n🗓️ Date: August 
  1-5\, 2027\n📍 Location: San Jose\, California\, USA\n⏰ Original Deadl
  ine (AoE): 2027-05-03 23:59:59\nCategory: 数据库/数据挖掘/内容检
@@ -477,8 +477,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2021 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20210202T235959
 DTEND;TZID="UTC-12:00":20210203T000059
-DTSTAMP:20261226T065947Z
-UID:8653f2fb-83a8-4ee5-accc-689139973b74
+DTSTAMP:20261227T065255Z
+UID:5bee3af1-8c4a-4ed9-94b1-911518747cba
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 12-14\, 2021\n📍 Location: Virtual\n
  ⏰ Original Deadline (AoE): 2021-02-02 23:59:59\nCategory: 数据库/数
@@ -491,8 +491,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20210209T235959
 DTEND;TZID="UTC-12:00":20210210T000059
-DTSTAMP:20261226T065947Z
-UID:3294f8a1-0b6b-4349-81fd-d86f33a1d2ba
+DTSTAMP:20261227T065255Z
+UID:3b830ab2-4958-4076-a231-ce0928450624
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 12-14\, 2021\n📍 Location: Virtual\n
  ⏰ Original Deadline (AoE): 2021-02-09 23:59:59\nCategory: 数据库/数
@@ -505,8 +505,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2022 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20220121T235959
 DTEND;TZID="UTC-12:00":20220122T000059
-DTSTAMP:20261226T065947Z
-UID:bbc411e3-8410-4b55-bf16-846e6cd4c5ac
+DTSTAMP:20261227T065255Z
+UID:22cc0c1c-be12-4c3f-af07-b9e3aaf34fca
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 7 (online) and July 12-14\, 2022\n📍 
  Location: Madrid / Online\n⏰ Original Deadline (AoE): 2022-01-21 23:59:5
@@ -520,8 +520,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2022 Paper Deadline
 DTSTART;TZID="UTC-12:00":20220128T235959
 DTEND;TZID="UTC-12:00":20220129T000059
-DTSTAMP:20261226T065947Z
-UID:13930bac-75dc-43ef-9432-553201a0391d
+DTSTAMP:20261227T065255Z
+UID:be88040c-2ed4-4fe8-9c19-d73b47dfb6d4
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 7 (online) and July 12-14\, 2022\n📍 
  Location: Madrid / Online\n⏰ Original Deadline (AoE): 2022-01-28 23:59:5
@@ -535,8 +535,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2023 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20230124T235959
 DTEND;TZID="UTC-12:00":20230125T000059
-DTSTAMP:20261226T065947Z
-UID:bbfd3bd7-abde-4ff2-9197-4e015896694e
+DTSTAMP:20261227T065255Z
+UID:5d595663-3318-401a-bba7-bf0c52e4d04c
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 24-26\, 2023\n📍 Location: Taipei\, T
  aiwan / Online\n⏰ Original Deadline (AoE): 2023-01-24 23:59:59\nCategory
@@ -550,8 +550,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2023 Paper Deadline
 DTSTART;TZID="UTC-12:00":20230131T235959
 DTEND;TZID="UTC-12:00":20230201T000059
-DTSTAMP:20261226T065947Z
-UID:8cec4d06-44b5-41ec-b489-74a55e7b6880
+DTSTAMP:20261227T065255Z
+UID:88c132f5-8623-4713-8a13-2c806ff41116
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 24-26\, 2023\n📍 Location: Taipei\, T
  aiwan / Online\n⏰ Original Deadline (AoE): 2023-01-31 23:59:59\nCategory
@@ -565,8 +565,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2024 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20240118T235959
 DTEND;TZID="UTC-12:00":20240119T000059
-DTSTAMP:20261226T065947Z
-UID:7a7aec6a-a4df-4dfc-850e-6d45704e920b
+DTSTAMP:20261227T065255Z
+UID:540a70be-89e8-4004-88e3-d57b1787f77f
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 15-17\, 2024\n📍 Location: Washington
   D.C.\, USA\n⏰ Original Deadline (AoE): 2024-01-18 23:59:59\nCategory: 
@@ -580,8 +580,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2024 Paper Deadline
 DTSTART;TZID="UTC-12:00":20240125T235959
 DTEND;TZID="UTC-12:00":20240126T000059
-DTSTAMP:20261226T065947Z
-UID:af35073c-657d-4daa-bca3-8f87d2df948f
+DTSTAMP:20261227T065255Z
+UID:431c23d7-bbce-4e0b-8177-d6d9b8b0cd1c
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 15-17\, 2024\n📍 Location: Washington
   D.C.\, USA\n⏰ Original Deadline (AoE): 2024-01-25 23:59:59\nCategory: 
@@ -595,8 +595,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2025 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20250116T235959
 DTEND;TZID="UTC-12:00":20250117T000059
-DTSTAMP:20261226T065947Z
-UID:c686ad1b-c659-4cf8-8c4f-83848fd009a5
+DTSTAMP:20261227T065255Z
+UID:b783a2da-911c-4e73-9a82-c2621e5bf966
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 14-16\, 2025\n📍 Location: Padova\, I
  taly\n⏰ Original Deadline (AoE): 2025-01-16 23:59:59\nCategory: 数据
@@ -610,8 +610,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2025 Paper Deadline
 DTSTART;TZID="UTC-12:00":20250123T235959
 DTEND;TZID="UTC-12:00":20250124T000059
-DTSTAMP:20261226T065947Z
-UID:d52c3bf6-8e8c-41e5-a1f4-f49f27e0e0ea
+DTSTAMP:20261227T065255Z
+UID:7a676f8a-901d-4e5e-9f65-078993acb465
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 14-16\, 2025\n📍 Location: Padova\, I
  taly\n⏰ Original Deadline (AoE): 2025-01-23 23:59:59\nCategory: 数据
@@ -625,8 +625,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2026 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20260115T235959
 DTEND;TZID="UTC-12:00":20260116T000059
-DTSTAMP:20261226T065947Z
-UID:f10cbedf-19c2-4a58-8070-e70fec0dc607
+DTSTAMP:20261227T065255Z
+UID:4edad6e3-a310-4a96-b406-80efa0de380f
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 21-23\, 2026\n📍 Location: Melbourne
  \, Australia\n⏰ Original Deadline (AoE): 2026-01-15 23:59:59\nCategory: 
@@ -640,8 +640,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20260122T235959
 DTEND;TZID="UTC-12:00":20260123T000059
-DTSTAMP:20261226T065947Z
-UID:101c0924-4b7f-4bca-81b4-1d15d542940c
+DTSTAMP:20261227T065255Z
+UID:fd29c32e-7e49-47dd-8dbc-df0bb7c1c4f8
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 21-23\, 2026\n📍 Location: Melbourne
  \, Australia\n⏰ Original Deadline (AoE): 2026-01-22 23:59:59\nCategory: 
@@ -655,8 +655,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2027 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20270114T235959
 DTEND;TZID="UTC-12:00":20270115T000059
-DTSTAMP:20261226T065947Z
-UID:3401c720-2227-4f56-ad4e-66c204eedc35
+DTSTAMP:20261227T065255Z
+UID:5479f4c2-366f-45b0-8416-764a04738b73
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 20-22\, 2027\n📍 Location: San Jose\,
   California\, USA\n⏰ Original Deadline (AoE): 2027-01-14 23:59:59\nCateg
@@ -670,8 +670,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20270121T235959
 DTEND;TZID="UTC-12:00":20270122T000059
-DTSTAMP:20261226T065947Z
-UID:37486828-af1d-46c2-a66f-88a82a95d258
+DTSTAMP:20261227T065255Z
+UID:6bfe001f-d53f-49bd-9737-5a5adb402dc7
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 20-22\, 2027\n📍 Location: San Jose\,
   California\, USA\n⏰ Original Deadline (AoE): 2027-01-21 23:59:59\nCateg
@@ -685,8 +685,8 @@ BEGIN:VEVENT
 SUMMARY:SIGIR 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20270405T235959
 DTEND;TZID="UTC-12:00":20270406T000059
-DTSTAMP:20261226T065947Z
-UID:3f2fb436-9178-42ee-a009-21637382cfab
+DTSTAMP:20261227T065255Z
+UID:66fb9467-e60a-4673-b33e-ac60a4460d3e
 DESCRIPTION:International Conference on Research on Development in Informa
  tion Retrieval\n🗓️ Date: July 20-22\, 2027\n📍 Location: San Jose\,
   California\, USA\n⏰ Original Deadline (AoE): 2027-04-05 23:59:59\nCateg
@@ -700,8 +700,8 @@ BEGIN:VEVENT
 SUMMARY:NAACL 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20201123T235959
 DTEND;TZID="UTC-12:00":20201124T000059
-DTSTAMP:20261226T065947Z
-UID:e7de6689-91c0-4f1c-b718-82e9d269eedc
+DTSTAMP:20261227T065255Z
+UID:2dccc47b-b435-4ff9-8d4b-c068effc2e01
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: June 7-9\, 2021\n
  📍 Location: Virtual\n⏰ Original Deadline (UTC-12): 2020-11-23 23:59:5
@@ -714,8 +714,8 @@ BEGIN:VEVENT
 SUMMARY:NAACL 2022 Paper Deadline [ARR January cycle]
 DTSTART;TZID="UTC-12:00":20220115T235959
 DTEND;TZID="UTC-12:00":20220116T000059
-DTSTAMP:20261226T065947Z
-UID:67b2ccdd-26b2-4f60-9b35-bf1c68ce194f
+DTSTAMP:20261227T065255Z
+UID:15450751-39f8-42cb-ab98-33fedccd2da7
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: July 11-13\, 2022\n
  📍 Location: Seattle\, Washington\, USA (Hybrid)\n⏰ Original Deadline 
@@ -730,8 +730,8 @@ SUMMARY:NAACL 2022 Paper Deadline [Commitment deadline for papers reviewed
   by ARR]
 DTSTART;TZID="UTC-12:00":20220306T235959
 DTEND;TZID="UTC-12:00":20220307T000059
-DTSTAMP:20261226T065947Z
-UID:ae86cfe2-31aa-4a7c-b8ea-4a1209c0fcbc
+DTSTAMP:20261227T065255Z
+UID:f3a439dd-38a2-4e53-ace7-e9170ce934bf
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: July 11-13\, 2022\n
  📍 Location: Seattle\, Washington\, USA (Hybrid)\n⏰ Original Deadline 
@@ -745,8 +745,8 @@ BEGIN:VEVENT
 SUMMARY:NAACL 2024 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20231215T235959
 DTEND;TZID="UTC-12:00":20231216T000059
-DTSTAMP:20261226T065947Z
-UID:72121e31-6fe1-448d-adbb-9c5639e701a0
+DTSTAMP:20261227T065255Z
+UID:30cfcc86-6962-4fda-8e0a-f40272f64f2f
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: June 17-19\, 2024\n
  📍 Location: Mexico City\, Mexico (Hybrid)\n⏰ Original Deadline (UTC-1
@@ -761,8 +761,8 @@ SUMMARY:NAACL 2024 Paper Deadline [Commitment deadline for papers reviewed
   by ARR]
 DTSTART;TZID="UTC-12:00":20240220T235959
 DTEND;TZID="UTC-12:00":20240221T000059
-DTSTAMP:20261226T065947Z
-UID:9064821a-619a-4f49-aa90-67197855dd45
+DTSTAMP:20261227T065255Z
+UID:2557a3a5-e9a9-4c98-9075-fc1111ed3a0d
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: June 17-19\, 2024\n
  📍 Location: Mexico City\, Mexico (Hybrid)\n⏰ Original Deadline (UTC-1
@@ -776,8 +776,8 @@ BEGIN:VEVENT
 SUMMARY:NAACL 2025 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20241015T235959
 DTEND;TZID="UTC-12:00":20241016T000059
-DTSTAMP:20261226T065947Z
-UID:e29fc6b8-2f7b-44cd-885d-ea8e2cf30732
+DTSTAMP:20261227T065255Z
+UID:8d537224-c2bf-42f3-a981-17173121eb33
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: April 30-May 2\, 202
  5\n📍 Location: Albuquerque\, New Mexico\, USA (Hybrid)\n⏰ Original De
@@ -792,8 +792,8 @@ SUMMARY:NAACL 2025 Paper Deadline [Commitment deadline for papers reviewed
   by ARR]
 DTSTART;TZID="UTC-12:00":20241216T235959
 DTEND;TZID="UTC-12:00":20241217T000059
-DTSTAMP:20261226T065947Z
-UID:dc92b531-af81-44c4-9fe8-8983b6fd0202
+DTSTAMP:20261227T065255Z
+UID:bd7d99de-6032-49a9-a0eb-9fe0ee9deb33
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: April 30-May 2\, 202
  5\n📍 Location: Albuquerque\, New Mexico\, USA (Hybrid)\n⏰ Original De
@@ -807,8 +807,8 @@ BEGIN:VEVENT
 SUMMARY:NAACL 2027 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20261012T235959
 DTEND;TZID="UTC-12:00":20261013T000059
-DTSTAMP:20261226T065947Z
-UID:15f3ec7d-910f-4309-af01-c0f667066a38
+DTSTAMP:20261227T065255Z
+UID:08a6eb31-f0c4-4b23-8e0e-1046874eb990
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: June 1-5\, 2027\n
  📍 Location: San Francisco\, California\, USA\n⏰ Original Deadline (UT
@@ -822,8 +822,8 @@ BEGIN:VEVENT
 SUMMARY:NAACL 2027 Rebuttal Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20261130T235959
 DTEND;TZID="UTC-12:00":20261201T000059
-DTSTAMP:20261226T065947Z
-UID:36cc8fa2-eead-4e08-93c0-b0f8786d92e6
+DTSTAMP:20261227T065255Z
+UID:e48402c0-8aa1-424c-a213-4626c09f035b
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: June 1-5\, 2027\n
  📍 Location: San Francisco\, California\, USA\n⏰ Original Deadline (UT
@@ -838,8 +838,8 @@ SUMMARY:NAACL 2027 Paper Deadline [NAACL commitment after ARR meta-reviews
  \; reviewed papers only]
 DTSTART;TZID="UTC-12:00":20261223T235959
 DTEND;TZID="UTC-12:00":20261224T000059
-DTSTAMP:20261226T065947Z
-UID:77672c7a-356f-4e43-9ebe-3e1244f62998
+DTSTAMP:20261227T065255Z
+UID:8c07a6e3-f6d5-4546-b75b-0ad681c56b70
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: June 1-5\, 2027\n
  📍 Location: San Francisco\, California\, USA\n⏰ Original Deadline (UT
@@ -854,8 +854,8 @@ SUMMARY:NAACL 2027 Decision Notification [NAACL commitment after ARR meta-
  reviews\; reviewed papers only]
 DTSTART;TZID="UTC-12:00":20270210T235959
 DTEND;TZID="UTC-12:00":20270211T000059
-DTSTAMP:20261226T065947Z
-UID:8d960ae0-ba60-4a89-a4b7-5b6bf3201c8f
+DTSTAMP:20261227T065255Z
+UID:8bcda8be-75ae-4f22-bf8a-79c14f266d55
 DESCRIPTION:The Annual Conference of the North American Chapter of the Ass
  ociation for Computational Linguistics\n🗓️ Date: June 1-5\, 2027\n
  📍 Location: San Francisco\, California\, USA\n⏰ Original Deadline (UT
@@ -878,8 +878,8 @@ BEGIN:VEVENT
 SUMMARY:ECCV 2022 Paper Deadline
 DTSTART;TZID="UTC-08:00":20220307T115900
 DTEND;TZID="UTC-08:00":20220307T120000
-DTSTAMP:20261226T065947Z
-UID:df3e78c3-9196-4621-99be-d23b6b652e44
+DTSTAMP:20261227T065255Z
+UID:ab7d5097-4390-4d73-a5a9-b03bc585fb23
 DESCRIPTION:European Conference on Computer Vision\n🗓️ Date: October 
  25-27\, 2022\n📍 Location: Tel-Aviv\, Israel (Hybrid)\n⏰ Original Dead
  line (UTC-8): 2022-03-07 11:59:00\nCategory: 人工智能 (AI)\nCCF B\, CO
@@ -892,8 +892,8 @@ BEGIN:VEVENT
 SUMMARY:ECCV 2024 Abstract Deadline
 DTSTART;TZID="UTC-08:00":20240229T130000
 DTEND;TZID="UTC-08:00":20240229T130100
-DTSTAMP:20261226T065947Z
-UID:53314c62-19c7-425f-8eac-ad01313819ec
+DTSTAMP:20261227T065255Z
+UID:8731ee6b-f038-4492-9a2c-5e595158532e
 DESCRIPTION:European Conference on Computer Vision\n🗓️ Date: October 
  1-4\, 2024\n📍 Location: MiCo Milano\, Italy\n⏰ Original Deadline (UTC
  -8): 2024-02-29 13:00:00\nCategory: 人工智能 (AI)\nCCF B\, CORE A*\, T
@@ -906,8 +906,8 @@ BEGIN:VEVENT
 SUMMARY:ECCV 2024 Paper Deadline
 DTSTART;TZID="UTC-08:00":20240307T130000
 DTEND;TZID="UTC-08:00":20240307T130100
-DTSTAMP:20261226T065947Z
-UID:de3ba7da-174a-407e-875f-018ba9a2e55d
+DTSTAMP:20261227T065255Z
+UID:f8d8002b-310d-49cd-9f16-0611562a85f3
 DESCRIPTION:European Conference on Computer Vision\n🗓️ Date: October 
  1-4\, 2024\n📍 Location: MiCo Milano\, Italy\n⏰ Original Deadline (UTC
  -8): 2024-03-07 13:00:00\nCategory: 人工智能 (AI)\nCCF B\, CORE A*\, T
@@ -920,8 +920,8 @@ BEGIN:VEVENT
 SUMMARY:ECCV 2026 Abstract Deadline
 DTSTART;TZID="UTC-08:00":20260226T140000
 DTEND;TZID="UTC-08:00":20260226T140100
-DTSTAMP:20261226T065947Z
-UID:57810ea5-3887-4b2b-a4a7-e88c9fd6c1af
+DTSTAMP:20261227T065255Z
+UID:4fbbdb4e-6262-408d-8c6a-5116c0d57e29
 DESCRIPTION:European Conference on Computer Vision\n🗓️ Date: Septembe
  r 10-12\, 2026\n📍 Location: Malmö\, Sweden\n⏰ Original Deadline (UTC
  -8): 2026-02-26 14:00:00\nCategory: 人工智能 (AI)\nCCF B\, CORE A*\, T
@@ -934,8 +934,8 @@ BEGIN:VEVENT
 SUMMARY:ECCV 2026 Paper Deadline
 DTSTART;TZID="UTC-08:00":20260305T140000
 DTEND;TZID="UTC-08:00":20260305T140100
-DTSTAMP:20261226T065947Z
-UID:05c76758-873a-4873-a3e9-ed4d749c8fd6
+DTSTAMP:20261227T065255Z
+UID:8315f2b8-3cf5-4fc0-bc0c-c8627f3fdabb
 DESCRIPTION:European Conference on Computer Vision\n🗓️ Date: Septembe
  r 10-12\, 2026\n📍 Location: Malmö\, Sweden\n⏰ Original Deadline (UTC
  -8): 2026-03-05 14:00:00\nCategory: 人工智能 (AI)\nCCF B\, CORE A*\, T
@@ -957,8 +957,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2021 Abstract Deadline
 DTSTART:20210521T200000Z
 DTEND:20210521T200100Z
-DTSTAMP:20261226T065947Z
-UID:5bc34fdc-caaa-48a5-a232-fdeefed1999b
+DTSTAMP:20261227T065255Z
+UID:940df061-486d-4428-8409-84c9a7576026
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 7-10\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (
  UTC+0): 2021-05-21 20:00:00\nCategory: 人工智能 (AI)\nCCF A\, CORE A*
@@ -971,8 +971,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2021 Paper Deadline
 DTSTART:20210528T200000Z
 DTEND:20210528T200100Z
-DTSTAMP:20261226T065947Z
-UID:8ee1e21f-bdf3-44b4-8d8a-95b524fc3dcf
+DTSTAMP:20261227T065255Z
+UID:07c2bc71-80a6-4d70-ade9-e41ecdb3057f
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 7-10\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (
  UTC+0): 2021-05-28 20:00:00\nCategory: 人工智能 (AI)\nCCF A\, CORE A*
@@ -985,8 +985,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2022 Abstract Deadline
 DTSTART:20220516T200000Z
 DTEND:20220516T200100Z
-DTSTAMP:20261226T065947Z
-UID:d9acf7fa-b377-4f61-b1fb-c76b4d1527cf
+DTSTAMP:20261227T065255Z
+UID:0d4b30fb-4268-46f9-9d47-bf93c0ef7d1e
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: November 28-December 1 (In-person) and December 6-8 (Virtual)\, 2022
  \n📍 Location: New Orleans\, Louisiana\, USA (Hybrid)\n⏰ Original Dead
@@ -1000,8 +1000,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2022 Paper Deadline
 DTSTART:20220519T200000Z
 DTEND:20220519T200100Z
-DTSTAMP:20261226T065947Z
-UID:84216bf9-dc76-42d2-acd6-c05a3dc06691
+DTSTAMP:20261227T065255Z
+UID:da88eabe-dfed-473a-a3dd-438adc9aa84f
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: November 28-December 1 (In-person) and December 6-8 (Virtual)\, 2022
  \n📍 Location: New Orleans\, Louisiana\, USA (Hybrid)\n⏰ Original Dead
@@ -1015,8 +1015,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2023 Abstract Deadline
 DTSTART:20230511T200000Z
 DTEND:20230511T200100Z
-DTSTAMP:20261226T065947Z
-UID:d6607f4e-4baf-41a4-9725-0644fd1b15c2
+DTSTAMP:20261227T065255Z
+UID:e8d7f0f8-de4d-4a6b-9b13-67669b896a00
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 12-14\, 2023\n📍 Location: New Orleans\, Louisiana\, USA\n
  ⏰ Original Deadline (UTC+0): 2023-05-11 20:00:00\nCategory: 人工智能
@@ -1029,8 +1029,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2023 Paper Deadline
 DTSTART:20230517T200000Z
 DTEND:20230517T200100Z
-DTSTAMP:20261226T065947Z
-UID:43099038-d2a1-4884-a4f2-f3569b7c0a00
+DTSTAMP:20261227T065255Z
+UID:d6683ce9-2dce-43fc-9f55-585401fac134
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 12-14\, 2023\n📍 Location: New Orleans\, Louisiana\, USA\n
  ⏰ Original Deadline (UTC+0): 2023-05-17 20:00:00\nCategory: 人工智能
@@ -1043,8 +1043,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2024 Abstract Deadline
 DTSTART:20240515T200000Z
 DTEND:20240515T200100Z
-DTSTAMP:20261226T065947Z
-UID:91061b56-25b9-4ea5-b4d6-d43ca57fcd6c
+DTSTAMP:20261227T065255Z
+UID:03bad8c5-339d-4d34-b065-a5b6e1fdc7b1
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 11-13\, 2024\n📍 Location: Vancouver\, Canada\n⏰ Origina
  l Deadline (UTC+0): 2024-05-15 20:00:00\nCategory: 人工智能 (AI)\nCCF 
@@ -1057,8 +1057,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2024 Paper Deadline
 DTSTART:20240522T200000Z
 DTEND:20240522T200100Z
-DTSTAMP:20261226T065947Z
-UID:9b9856f7-47ed-4a3d-885c-7cb2993d9f33
+DTSTAMP:20261227T065255Z
+UID:a1c2d8c9-bd8e-4808-b62c-384443728c45
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 11-13\, 2024\n📍 Location: Vancouver\, Canada\n⏰ Origina
  l Deadline (UTC+0): 2024-05-22 20:00:00\nCategory: 人工智能 (AI)\nCCF 
@@ -1071,8 +1071,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2025 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20250511T235959
 DTEND;TZID="UTC-12:00":20250512T000059
-DTSTAMP:20261226T065947Z
-UID:25b2a67c-3381-4e72-9d66-dc86945b6b6b
+DTSTAMP:20261227T065255Z
+UID:34d3fd49-274d-4c5f-b2da-f929b1ac9ba9
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 3-5 (San Diego and Mexico City)\, 2025\n📍 Location: San D
  iego Convention Center\, USA\; Mexico City\, Mexico\n⏰ Original Deadline
@@ -1086,8 +1086,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2025 Paper Deadline
 DTSTART;TZID="UTC-12:00":20250515T235959
 DTEND;TZID="UTC-12:00":20250516T000059
-DTSTAMP:20261226T065947Z
-UID:02b1784a-9db2-4c11-90d6-8209b7ff11aa
+DTSTAMP:20261227T065255Z
+UID:b50e3015-b613-4c7f-bbe2-a9557b7f9d57
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 3-5 (San Diego and Mexico City)\, 2025\n📍 Location: San D
  iego Convention Center\, USA\; Mexico City\, Mexico\n⏰ Original Deadline
@@ -1101,8 +1101,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2026 Abstract Deadline
 DTSTART:20260505T115959Z
 DTEND:20260505T120059Z
-DTSTAMP:20261226T065947Z
-UID:3737682c-35cb-45a3-9a1a-432f0ff10fac
+DTSTAMP:20261227T065255Z
+UID:c1e76327-7e51-4ad3-a1b5-5b6e0b43c828
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 8-10 (Sydney)\, December 9-11 (Atlanta and Paris)\, 2026\n
  📍 Location: Sydney\, Australia\; Atlanta\, USA\; Paris\, France\n⏰ Or
@@ -1116,8 +1116,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2026 Paper Deadline
 DTSTART:20260507T115959Z
 DTEND:20260507T120059Z
-DTSTAMP:20261226T065947Z
-UID:8bd55c96-8b1c-417c-8639-669a112b9331
+DTSTAMP:20261227T065255Z
+UID:4d3a7388-33f9-417a-ae28-741fef0c743b
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 8-10 (Sydney)\, December 9-11 (Atlanta and Paris)\, 2026\n
  📍 Location: Sydney\, Australia\; Atlanta\, USA\; Paris\, France\n⏰ Or
@@ -1131,8 +1131,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2026 Rebuttal Deadline
 DTSTART:20260804T115959Z
 DTEND:20260804T120059Z
-DTSTAMP:20261226T065947Z
-UID:3a70227f-7fe7-49c8-abd5-e69808b71ae2
+DTSTAMP:20261227T065255Z
+UID:73cd36cb-8574-4da7-8faf-4054a317f23d
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 8-10 (Sydney)\, December 9-11 (Atlanta and Paris)\, 2026\n
  📍 Location: Sydney\, Australia\; Atlanta\, USA\; Paris\, France\n⏰ Or
@@ -1146,8 +1146,8 @@ BEGIN:VEVENT
 SUMMARY:NeurIPS 2026 Decision Notification
 DTSTART:20260925T115959Z
 DTEND:20260925T120059Z
-DTSTAMP:20261226T065947Z
-UID:409f8453-49a2-4f57-a437-c8b65c600147
+DTSTAMP:20261227T065255Z
+UID:51c5ccfa-4bcb-4728-b56c-61c5c90aa861
 DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ D
  ate: December 8-10 (Sydney)\, December 9-11 (Atlanta and Paris)\, 2026\n
  📍 Location: Sydney\, Australia\; Atlanta\, USA\; Paris\, France\n⏰ Or
@@ -1161,8 +1161,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2021 Abstract Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20210510T235959
 DTEND;TZID="UTC-12:00":20210511T000059
-DTSTAMP:20261226T065947Z
-UID:f8a58abf-62e7-4b3f-b71b-c62a2e038017
+DTSTAMP:20261227T065255Z
+UID:3e8aec5a-9abd-4567-ac0a-0b4612ba9bee
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: November 7-9\, 2021\n📍 Location: Punta Cana
  \, Dominican Republic (Hybrid)\n⏰ Original Deadline (UTC-12): 2021-05-10
@@ -1176,8 +1176,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2021 Paper Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20210517T235959
 DTEND;TZID="UTC-12:00":20210518T000059
-DTSTAMP:20261226T065947Z
-UID:0ef8854a-9c2b-4d12-8fcb-13f2cb5f3af5
+DTSTAMP:20261227T065255Z
+UID:28b85eba-a059-4ea6-a21c-cd96bacd495d
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: November 7-9\, 2021\n📍 Location: Punta Cana
  \, Dominican Republic (Hybrid)\n⏰ Original Deadline (UTC-12): 2021-05-17
@@ -1191,8 +1191,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2021 Paper Deadline [ARR pilot\; reviews ready by July 29]
 DTSTART;TZID="UTC-12:00":20210515T235959
 DTEND;TZID="UTC-12:00":20210516T000059
-DTSTAMP:20261226T065947Z
-UID:2663ac4e-c9aa-4de7-a0ae-ae1d6ced82d3
+DTSTAMP:20261227T065255Z
+UID:c4f77385-c080-4822-be09-4efbb9dc57d3
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: November 7-9\, 2021\n📍 Location: Punta Cana
  \, Dominican Republic (Hybrid)\n⏰ Original Deadline (UTC-12): 2021-05-15
@@ -1206,8 +1206,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2022 Abstract Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20220617T235959
 DTEND;TZID="UTC-12:00":20220618T000059
-DTSTAMP:20261226T065947Z
-UID:0977a53c-f80d-4fa6-8c72-598eb196590a
+DTSTAMP:20261227T065255Z
+UID:9a267b6b-68a1-4bb4-927d-95938a6d6699
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: December 9-11\, 2022\n📍 Location: Abu Dhabi 
  (Hybrid)\n⏰ Original Deadline (UTC-12): 2022-06-17 23:59:59\nCategory: 
@@ -1220,8 +1220,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2022 Paper Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20220624T235959
 DTEND;TZID="UTC-12:00":20220625T000059
-DTSTAMP:20261226T065947Z
-UID:ed034954-54b6-4f0c-a088-5b5d7b9f06c6
+DTSTAMP:20261227T065255Z
+UID:66e34795-8cbc-469d-a3b7-3e9933ff189e
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: December 9-11\, 2022\n📍 Location: Abu Dhabi 
  (Hybrid)\n⏰ Original Deadline (UTC-12): 2022-06-24 23:59:59\nCategory: 
@@ -1235,8 +1235,8 @@ SUMMARY:EMNLP 2022 Paper Deadline [Commitment deadline for papers reviewed
   by ARR]
 DTSTART;TZID="UTC-12:00":20220724T235959
 DTEND;TZID="UTC-12:00":20220725T000059
-DTSTAMP:20261226T065947Z
-UID:0af16da9-9b25-4307-886b-f775ea4b979d
+DTSTAMP:20261227T065255Z
+UID:a50faa33-42dc-4246-b72e-e86e11fce7ca
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: December 9-11\, 2022\n📍 Location: Abu Dhabi 
  (Hybrid)\n⏰ Original Deadline (UTC-12): 2022-07-24 23:59:59\nCategory: 
@@ -1249,8 +1249,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2023 Abstract Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20230616T235959
 DTEND;TZID="UTC-12:00":20230617T000059
-DTSTAMP:20261226T065947Z
-UID:be768d35-091f-4f1c-a6f9-490760dbfbd3
+DTSTAMP:20261227T065255Z
+UID:704036c1-74dc-4684-a532-91352717d8b5
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: December 8-10\, 2023\n📍 Location: Singapore 
  (Hybrid)\n⏰ Original Deadline (UTC-12): 2023-06-16 23:59:59\nCategory: 
@@ -1263,8 +1263,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2023 Paper Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20230623T235959
 DTEND;TZID="UTC-12:00":20230624T000059
-DTSTAMP:20261226T065947Z
-UID:3b57f15d-7354-4084-a55c-666a5f030fd1
+DTSTAMP:20261227T065255Z
+UID:df653e2f-283f-42b4-80be-130ed355a413
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: December 8-10\, 2023\n📍 Location: Singapore 
  (Hybrid)\n⏰ Original Deadline (UTC-12): 2023-06-23 23:59:59\nCategory: 
@@ -1277,8 +1277,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2023 Paper Deadline [ARR submission]
 DTSTART;TZID="UTC-12:00":20230615T235959
 DTEND;TZID="UTC-12:00":20230616T000059
-DTSTAMP:20261226T065947Z
-UID:2426b2da-49d3-4731-8715-8470b1da9dc0
+DTSTAMP:20261227T065255Z
+UID:0acae343-10ef-4c69-8353-52180fc90694
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: December 8-10\, 2023\n📍 Location: Singapore 
  (Hybrid)\n⏰ Original Deadline (UTC-12): 2023-06-15 23:59:59\nCategory: 
@@ -1292,8 +1292,8 @@ SUMMARY:EMNLP 2023 Paper Deadline [Commitment deadline for papers reviewed
   by ARR]
 DTSTART;TZID="UTC-12:00":20230822T235959
 DTEND;TZID="UTC-12:00":20230823T000059
-DTSTAMP:20261226T065947Z
-UID:61283d08-ce02-4f47-8099-e08f7fd690dc
+DTSTAMP:20261227T065255Z
+UID:511824b3-72a0-4450-8eb4-aa7a3fd3f325
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: December 8-10\, 2023\n📍 Location: Singapore 
  (Hybrid)\n⏰ Original Deadline (UTC-12): 2023-08-22 23:59:59\nCategory: 
@@ -1306,8 +1306,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2024 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20240615T235959
 DTEND;TZID="UTC-12:00":20240616T000059
-DTSTAMP:20261226T065947Z
-UID:caf1f7cd-f571-4c0b-805f-e560b62aa4c0
+DTSTAMP:20261227T065255Z
+UID:205e08a9-4def-437d-b34c-77f5061a93bb
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: November 12-14\, 2024\n📍 Location: Miami\, F
  lorida\, USA (Hybrid)\n⏰ Original Deadline (UTC-12): 2024-06-15 23:59:59
@@ -1321,8 +1321,8 @@ SUMMARY:EMNLP 2024 Paper Deadline [Commitment deadline for papers reviewed
   by ARR]
 DTSTART;TZID="UTC-12:00":20240820T235959
 DTEND;TZID="UTC-12:00":20240821T000059
-DTSTAMP:20261226T065947Z
-UID:023b564f-0787-4d0d-bf02-dda9f2d95ec9
+DTSTAMP:20261227T065255Z
+UID:55294d3e-c355-4d79-a1ce-63147ef08170
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: November 12-14\, 2024\n📍 Location: Miami\, F
  lorida\, USA (Hybrid)\n⏰ Original Deadline (UTC-12): 2024-08-20 23:59:59
@@ -1335,8 +1335,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2025 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20250519T235959
 DTEND;TZID="UTC-12:00":20250520T000059
-DTSTAMP:20261226T065947Z
-UID:6677fa4d-e842-4a1c-aa18-f196ab52a646
+DTSTAMP:20261227T065255Z
+UID:f7565345-fc06-43eb-a994-91c9a407d70f
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: November 5-7\, 2025\n📍 Location: Suzhou\, Ch
  ina (Hybrid)\n⏰ Original Deadline (UTC-12): 2025-05-19 23:59:59\nCategor
@@ -1350,8 +1350,8 @@ SUMMARY:EMNLP 2025 Paper Deadline [Commitment deadline for papers reviewed
   by ARR]
 DTSTART;TZID="UTC-12:00":20250801T235959
 DTEND;TZID="UTC-12:00":20250802T000059
-DTSTAMP:20261226T065947Z
-UID:947535c0-84f1-4a75-9e6f-d3a3f1be6b5b
+DTSTAMP:20261227T065255Z
+UID:1630964b-de92-4681-8820-68e81c312790
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: November 5-7\, 2025\n📍 Location: Suzhou\, Ch
  ina (Hybrid)\n⏰ Original Deadline (UTC-12): 2025-08-01 23:59:59\nCategor
@@ -1364,8 +1364,8 @@ BEGIN:VEVENT
 SUMMARY:EMNLP 2026 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20260525T235959
 DTEND;TZID="UTC-12:00":20260526T000059
-DTSTAMP:20261226T065947Z
-UID:030eb8e0-ebc2-4637-b202-ea509d3d4a75
+DTSTAMP:20261227T065255Z
+UID:4f923baf-0e49-4185-8027-bd5920d772af
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: October 25-27\, 2026\n📍 Location: Budapest\,
   Hungary (Hybrid)\n⏰ Original Deadline (UTC-12): 2026-05-25 23:59:59\nCa
@@ -1379,8 +1379,8 @@ SUMMARY:EMNLP 2026 Paper Deadline [Commitment deadline for papers with ARR
   reviews and meta-reviews]
 DTSTART;TZID="UTC-12:00":20260802T235959
 DTEND;TZID="UTC-12:00":20260803T000059
-DTSTAMP:20261226T065947Z
-UID:ce223940-ab32-4a37-8cbd-27cd12439ad9
+DTSTAMP:20261227T065255Z
+UID:b6ce19eb-9604-4861-aead-d8d50596279b
 DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
   Processing\n🗓️ Date: October 25-27\, 2026\n📍 Location: Budapest\,
   Hungary (Hybrid)\n⏰ Original Deadline (UTC-12): 2026-08-02 23:59:59\nCa
@@ -1390,11 +1390,25 @@ LOCATION:Budapest\, Hungary (Hybrid)
 URL:https://2026.emnlp.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:EMNLP 2027 Paper Deadline [ARR Submission]
+DTSTART;TZID="UTC-12:00":20270405T235959
+DTEND;TZID="UTC-12:00":20270406T000059
+DTSTAMP:20261227T065255Z
+UID:cb4e471a-9b80-46b6-8b00-17309d6ca5ef
+DESCRIPTION:The annual Conference on Empirical Methods in Natural Language
+  Processing\n🗓️ Date: November 2-7\, 2027\n📍 Location: Barceló Ma
+ ya Riviera\, Mexico\n⏰ Original Deadline (UTC-12): 2027-04-05 23:59:59\n
+ Category: 人工智能 (AI)\nCCF B\, CORE A*\, THCPL A\nConference Website
+ : https://2027.emnlp.org/\nDBLP Index: https://dblp.org/db/conf/emnlp
+LOCATION:Barceló Maya Riviera\, Mexico
+URL:https://2027.emnlp.org/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:EACL 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20201007T235959
 DTEND;TZID="UTC-12:00":20201008T000059
-DTSTAMP:20261226T065947Z
-UID:eb10bc01-ed2c-496d-8cba-5f6eab508685
+DTSTAMP:20261227T065255Z
+UID:6490a4a6-0c65-4aa4-840f-45d6beb705c2
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: April 21-23\, 2021\n📍 L
  ocation: Virtual\n⏰ Original Deadline (UTC-12): 2020-10-07 23:59:59\nCat
@@ -1407,8 +1421,8 @@ BEGIN:VEVENT
 SUMMARY:EACL 2023 Abstract Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20221013T235959
 DTEND;TZID="UTC-12:00":20221014T000059
-DTSTAMP:20261226T065947Z
-UID:82a935d7-6d8e-4809-a694-7d6cb65ee000
+DTSTAMP:20261227T065255Z
+UID:f4796982-126c-47e6-9581-fdc3f0fdc3a6
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: May 2-4\, 2023\n📍 Locat
  ion: Dubrovnik\, Croatia (Hybrid)\n⏰ Original Deadline (UTC-12): 2022-10
@@ -1421,8 +1435,8 @@ BEGIN:VEVENT
 SUMMARY:EACL 2023 Paper Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20221020T235959
 DTEND;TZID="UTC-12:00":20221021T000059
-DTSTAMP:20261226T065947Z
-UID:a540d072-55da-4d68-a53b-4dbdae42357a
+DTSTAMP:20261227T065255Z
+UID:2b60feb5-9c33-4c75-bd85-f323d7f8018f
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: May 2-4\, 2023\n📍 Locat
  ion: Dubrovnik\, Croatia (Hybrid)\n⏰ Original Deadline (UTC-12): 2022-10
@@ -1435,8 +1449,8 @@ BEGIN:VEVENT
 SUMMARY:EACL 2023 Paper Deadline [ARR submission]
 DTSTART;TZID="UTC-12:00":20221015T235959
 DTEND;TZID="UTC-12:00":20221016T000059
-DTSTAMP:20261226T065947Z
-UID:9132f9a8-73a1-45ec-bce1-5fe8a6c47960
+DTSTAMP:20261227T065255Z
+UID:a3d4b852-70b7-4bf3-b9d0-1a743f757c0a
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: May 2-4\, 2023\n📍 Locat
  ion: Dubrovnik\, Croatia (Hybrid)\n⏰ Original Deadline (UTC-12): 2022-10
@@ -1449,8 +1463,8 @@ BEGIN:VEVENT
 SUMMARY:EACL 2024 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20231015T235959
 DTEND;TZID="UTC-12:00":20231016T000059
-DTSTAMP:20261226T065947Z
-UID:936d3a2c-b074-4f63-abef-554f01d86a73
+DTSTAMP:20261227T065255Z
+UID:9ae2e318-0ff1-4fbe-848f-4af126340c29
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: March 18-20\, 2024\n📍 L
  ocation: St. Julians\, Malta (Hybrid)\n⏰ Original Deadline (UTC-12): 202
@@ -1464,8 +1478,8 @@ SUMMARY:EACL 2024 Paper Deadline [Commitment deadline for papers reviewed
  by ARR]
 DTSTART;TZID="UTC-12:00":20231220T235959
 DTEND;TZID="UTC-12:00":20231221T000059
-DTSTAMP:20261226T065947Z
-UID:5539e6c4-beb2-4436-8153-7392d459f7da
+DTSTAMP:20261227T065255Z
+UID:6cbbef05-70a2-49e0-8ede-8fbcb70d3616
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: March 18-20\, 2024\n📍 L
  ocation: St. Julians\, Malta (Hybrid)\n⏰ Original Deadline (UTC-12): 202
@@ -1478,8 +1492,8 @@ BEGIN:VEVENT
 SUMMARY:EACL 2026 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20251006T235959
 DTEND;TZID="UTC-12:00":20251007T000059
-DTSTAMP:20261226T065947Z
-UID:ff0def38-a5a3-4050-9784-56b8a1fef5d1
+DTSTAMP:20261227T065255Z
+UID:33c4632b-1385-4b68-ae1f-1d0cee2f58e0
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: March 25-27\, 2026\n📍 L
  ocation: Rabat\, Morocco (Hybrid)\n⏰ Original Deadline (AoE): 2025-10-06
@@ -1493,8 +1507,8 @@ SUMMARY:EACL 2026 Paper Deadline [Commitment deadline for papers reviewed
  by ARR]
 DTSTART;TZID="UTC-12:00":20251214T235959
 DTEND;TZID="UTC-12:00":20251215T000059
-DTSTAMP:20261226T065947Z
-UID:2cbb3872-2b87-438d-ad8e-ef8ff5ac65a6
+DTSTAMP:20261227T065255Z
+UID:adfaf4f5-6608-43ba-9144-5ac423dad5a5
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: March 25-27\, 2026\n📍 L
  ocation: Rabat\, Morocco (Hybrid)\n⏰ Original Deadline (AoE): 2025-12-14
@@ -1507,8 +1521,8 @@ BEGIN:VEVENT
 SUMMARY:EACL 2027 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20260803T235959
 DTEND;TZID="UTC-12:00":20260804T000059
-DTSTAMP:20261226T065947Z
-UID:acb7acd3-63c3-45f9-b438-231c48dafee4
+DTSTAMP:20261227T065255Z
+UID:fc6559ee-a434-4885-9297-5423d852c83d
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: March 10-12\, 2027\n📍 L
  ocation: Athens\, Greece\n⏰ Original Deadline (UTC-12): 2026-08-03 23:59
@@ -1521,8 +1535,8 @@ BEGIN:VEVENT
 SUMMARY:EACL 2027 Rebuttal Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20260919T235959
 DTEND;TZID="UTC-12:00":20260920T000059
-DTSTAMP:20261226T065947Z
-UID:c2d35e39-4cc2-454e-ba09-cf2cdf5cc22e
+DTSTAMP:20261227T065255Z
+UID:77839b4c-d82c-4f1b-9bb2-4fe6dafe9a2a
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: March 10-12\, 2027\n📍 L
  ocation: Athens\, Greece\n⏰ Original Deadline (UTC-12): 2026-09-19 23:59
@@ -1536,8 +1550,8 @@ SUMMARY:EACL 2027 Paper Deadline [EACL commitment after ARR meta-reviews\;
   reviewed papers only]
 DTSTART;TZID="UTC-12:00":20261011T235959
 DTEND;TZID="UTC-12:00":20261012T000059
-DTSTAMP:20261226T065947Z
-UID:6f13da9f-a0a7-4b24-8a1d-a0ca2c3784b6
+DTSTAMP:20261227T065255Z
+UID:4cce0f30-45cb-4456-9d34-5f290ec378a0
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: March 10-12\, 2027\n📍 L
  ocation: Athens\, Greece\n⏰ Original Deadline (UTC-12): 2026-10-11 23:59
@@ -1551,8 +1565,8 @@ SUMMARY:EACL 2027 Decision Notification [EACL commitment after ARR meta-re
  views\; reviewed papers only]
 DTSTART;TZID="UTC-12:00":20261112T235959
 DTEND;TZID="UTC-12:00":20261113T000059
-DTSTAMP:20261226T065947Z
-UID:67eea9ae-161b-4ca4-8d47-3378314c81f7
+DTSTAMP:20261227T065255Z
+UID:665cf222-e3ad-46ff-ad87-d01cbcf688ae
 DESCRIPTION:The Annual Conference of the European Chapter of the Associati
  on for Computational Linguistics\n🗓️ Date: March 10-12\, 2027\n📍 L
  ocation: Athens\, Greece\n⏰ Original Deadline (UTC-12): 2026-11-12 23:59
@@ -1565,8 +1579,8 @@ BEGIN:VEVENT
 SUMMARY:IJCAI 2021 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20210113T235959
 DTEND;TZID="UTC-12:00":20210114T000059
-DTSTAMP:20261226T065947Z
-UID:721deffb-c923-47e4-98dc-3faea6b03fdb
+DTSTAMP:20261227T065255Z
+UID:b32d6dc1-aa31-4bd2-a0a9-cd93d9348749
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 23-26\, 2021\n📍 Location: Virtual conference\n⏰ 
  Original Deadline (UTC-12): 2021-01-13 23:59:59\nCategory: 人工智能 (A
@@ -1579,8 +1593,8 @@ BEGIN:VEVENT
 SUMMARY:IJCAI 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20210120T235959
 DTEND;TZID="UTC-12:00":20210121T000059
-DTSTAMP:20261226T065947Z
-UID:639d838a-954c-47b0-8f91-8e50ed92332f
+DTSTAMP:20261227T065255Z
+UID:83f1921c-b32a-41c4-81ef-ea2e1a468164
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 23-26\, 2021\n📍 Location: Virtual conference\n⏰ 
  Original Deadline (UTC-12): 2021-01-20 23:59:59\nCategory: 人工智能 (A
@@ -1603,8 +1617,8 @@ SUMMARY:IJCAI 2022 Abstract Deadline [Abstract: January 7\, 23:59 AoE (UTC
  -12)\, converted to CET (UTC+1)\; full paper: January 14\, 23:59 CET]
 DTSTART;TZID="UTC+01:00":20220108T125900
 DTEND;TZID="UTC+01:00":20220108T130000
-DTSTAMP:20261226T065947Z
-UID:8a97b43e-aab2-448f-bac2-54eb4091f028
+DTSTAMP:20261227T065255Z
+UID:b307e5a7-413f-49a7-acaf-93fdabe40dd8
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: July 25-29\, 2022\n📍 Location: Vienna\, Austria.\n⏰ Ori
  ginal Deadline (UTC+1): 2022-01-08 12:59:00\nCategory: 人工智能 (AI)\n
@@ -1618,8 +1632,8 @@ SUMMARY:IJCAI 2022 Paper Deadline [Abstract: January 7\, 23:59 AoE (UTC-12
  )\, converted to CET (UTC+1)\; full paper: January 14\, 23:59 CET]
 DTSTART;TZID="UTC+01:00":20220114T235959
 DTEND;TZID="UTC+01:00":20220115T000059
-DTSTAMP:20261226T065947Z
-UID:47142d9c-b017-41f6-a11a-b20f902db8d9
+DTSTAMP:20261227T065255Z
+UID:44f83f38-942c-4447-a43e-11c4a2336d71
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: July 25-29\, 2022\n📍 Location: Vienna\, Austria.\n⏰ Ori
  ginal Deadline (UTC+1): 2022-01-14 23:59:59\nCategory: 人工智能 (AI)\n
@@ -1632,8 +1646,8 @@ BEGIN:VEVENT
 SUMMARY:IJCAI 2023 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20230111T235959
 DTEND;TZID="UTC-12:00":20230112T000059
-DTSTAMP:20261226T065947Z
-UID:a017a51d-a679-412a-922a-82f09dcba27d
+DTSTAMP:20261227T065255Z
+UID:d2922592-df25-42b7-908d-3c24463adcd4
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 22-25\, 2023\n📍 Location: Macao\, China\n⏰ Origi
  nal Deadline (UTC-12): 2023-01-11 23:59:59\nCategory: 人工智能 (AI)\nC
@@ -1646,8 +1660,8 @@ BEGIN:VEVENT
 SUMMARY:IJCAI 2023 Paper Deadline
 DTSTART;TZID="UTC-12:00":20230118T235959
 DTEND;TZID="UTC-12:00":20230119T000059
-DTSTAMP:20261226T065947Z
-UID:20ef6b58-f40a-446d-8de1-18ce5277f7c4
+DTSTAMP:20261227T065255Z
+UID:26d483e5-305f-4d96-a2c6-5f5f7e1278fa
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 22-25\, 2023\n📍 Location: Macao\, China\n⏰ Origi
  nal Deadline (UTC-12): 2023-01-18 23:59:59\nCategory: 人工智能 (AI)\nC
@@ -1660,8 +1674,8 @@ BEGIN:VEVENT
 SUMMARY:IJCAI 2024 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20240110T235959
 DTEND;TZID="UTC-12:00":20240111T000059
-DTSTAMP:20261226T065947Z
-UID:6fa1f322-f661-4eb9-8dba-f2ad05c560bf
+DTSTAMP:20261227T065255Z
+UID:281b1638-45ab-43cc-ac81-31f348b98aad
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 6-9\, 2024\n📍 Location: Jeju Island\, South Korea.
  \n⏰ Original Deadline (UTC-12): 2024-01-10 23:59:59\nCategory: 人工智
@@ -1674,8 +1688,8 @@ BEGIN:VEVENT
 SUMMARY:IJCAI 2024 Paper Deadline
 DTSTART;TZID="UTC-12:00":20240117T235959
 DTEND;TZID="UTC-12:00":20240118T000059
-DTSTAMP:20261226T065947Z
-UID:5986b567-aea6-4078-b5e0-b29f1a0aa4d5
+DTSTAMP:20261227T065255Z
+UID:bee8569f-e8b9-4e5f-99dc-519cd1a4da27
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 6-9\, 2024\n📍 Location: Jeju Island\, South Korea.
  \n⏰ Original Deadline (UTC-12): 2024-01-17 23:59:59\nCategory: 人工智
@@ -1689,8 +1703,8 @@ SUMMARY:IJCAI 2025 Abstract Deadline [Separate satellite event: August 29-
  31\, 2025\, Guangzhou\, China]
 DTSTART;TZID="UTC-12:00":20250116T235959
 DTEND;TZID="UTC-12:00":20250117T000059
-DTSTAMP:20261226T065947Z
-UID:3ab43152-fb6c-4770-91fc-489c899c4f6f
+DTSTAMP:20261227T065255Z
+UID:ee2416a0-a1f1-4ec1-9438-f1a14fa37752
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 19-22\, 2025\n📍 Location: Montreal\, Canada.\n⏰ 
  Original Deadline (UTC-12): 2025-01-16 23:59:59\nCategory: 人工智能 (A
@@ -1704,8 +1718,8 @@ SUMMARY:IJCAI 2025 Paper Deadline [Separate satellite event: August 29-31
  \, 2025\, Guangzhou\, China]
 DTSTART;TZID="UTC-12:00":20250123T235959
 DTEND;TZID="UTC-12:00":20250124T000059
-DTSTAMP:20261226T065947Z
-UID:fd3133e3-f88d-46ef-bd32-1e22f35db918
+DTSTAMP:20261227T065255Z
+UID:bad08745-acbf-4def-8d1a-8f3225aded0b
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 19-22\, 2025\n📍 Location: Montreal\, Canada.\n⏰ 
  Original Deadline (UTC-12): 2025-01-23 23:59:59\nCategory: 人工智能 (A
@@ -1718,8 +1732,8 @@ BEGIN:VEVENT
 SUMMARY:IJCAI 2026 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20260112T235959
 DTEND;TZID="UTC-12:00":20260113T000059
-DTSTAMP:20261226T065947Z
-UID:9eebd4c8-e4b0-4564-849e-70f010cf4c6f
+DTSTAMP:20261227T065255Z
+UID:1df37e38-89a5-4d05-b9d0-b6e6b5348e3e
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 18-21\, 2026\n📍 Location: Bremen\, Germany\n⏰ Or
  iginal Deadline (UTC-12): 2026-01-12 23:59:59\nCategory: 人工智能 (AI)
@@ -1732,8 +1746,8 @@ BEGIN:VEVENT
 SUMMARY:IJCAI 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20260119T235959
 DTEND;TZID="UTC-12:00":20260120T000059
-DTSTAMP:20261226T065947Z
-UID:a6eae20b-828f-49ab-8f53-799919159833
+DTSTAMP:20261227T065255Z
+UID:58087951-0c05-4bff-b177-a27ed0513fd8
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 18-21\, 2026\n📍 Location: Bremen\, Germany\n⏰ Or
  iginal Deadline (UTC-12): 2026-01-19 23:59:59\nCategory: 人工智能 (AI)
@@ -1747,8 +1761,8 @@ SUMMARY:IJCAI 2027 Abstract Deadline [Separate satellite event: August 15-
  17\, 2027\, Hengqin\, China]
 DTSTART;TZID="UTC-12:00":20270104T235959
 DTEND;TZID="UTC-12:00":20270105T000059
-DTSTAMP:20261226T065947Z
-UID:fc5529e2-d02e-4b96-bf1d-a3cdd64e078e
+DTSTAMP:20261227T065255Z
+UID:83ea6444-0f05-4a3c-be69-05ece42720d3
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 7-13\, 2027\n📍 Location: Kyoto\, Japan\n⏰ Origin
  al Deadline (AoE): 2027-01-04 23:59:59\nCategory: 人工智能 (AI)\nCCF B
@@ -1762,8 +1776,8 @@ SUMMARY:IJCAI 2027 Paper Deadline [Separate satellite event: August 15-17
  \, 2027\, Hengqin\, China]
 DTSTART;TZID="UTC-12:00":20270111T235959
 DTEND;TZID="UTC-12:00":20270112T000059
-DTSTAMP:20261226T065947Z
-UID:70733a36-708f-4c88-ad6c-63267f07e12d
+DTSTAMP:20261227T065255Z
+UID:5e537b3f-af99-47cb-b95b-52e73827fef2
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 7-13\, 2027\n📍 Location: Kyoto\, Japan\n⏰ Origin
  al Deadline (AoE): 2027-01-11 23:59:59\nCategory: 人工智能 (AI)\nCCF B
@@ -1777,8 +1791,8 @@ SUMMARY:IJCAI 2027 Rebuttal Deadline [Separate satellite event: August 15-
  17\, 2027\, Hengqin\, China]
 DTSTART;TZID="UTC-12:00":20270402T235959
 DTEND;TZID="UTC-12:00":20270403T000059
-DTSTAMP:20261226T065947Z
-UID:67002e40-19d5-46af-9f65-cc33cb6bff3e
+DTSTAMP:20261227T065255Z
+UID:65f32295-1790-497f-9aae-c75d7c71d918
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 7-13\, 2027\n📍 Location: Kyoto\, Japan\n⏰ Origin
  al Deadline (AoE): 2027-04-02 23:59:59\nCategory: 人工智能 (AI)\nCCF B
@@ -1792,8 +1806,8 @@ SUMMARY:IJCAI 2027 Decision Notification [Separate satellite event: August
   15-17\, 2027\, Hengqin\, China]
 DTSTART;TZID="UTC-12:00":20270421T235959
 DTEND;TZID="UTC-12:00":20270422T000059
-DTSTAMP:20261226T065947Z
-UID:72eb1fa0-468f-4c61-8448-6a41990ea1c0
+DTSTAMP:20261227T065255Z
+UID:7216e078-b084-4465-8a37-babefbc8b4ae
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n
  🗓️ Date: August 7-13\, 2027\n📍 Location: Kyoto\, Japan\n⏰ Origin
  al Deadline (AoE): 2027-04-21 23:59:59\nCategory: 人工智能 (AI)\nCCF B
@@ -1806,8 +1820,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2021 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20210125T235959
 DTEND;TZID="UTC-12:00":20210126T000059
-DTSTAMP:20261226T065947Z
-UID:5a657fb3-4b37-4e37-9588-f29520e7ccbb
+DTSTAMP:20261227T065255Z
+UID:1ec14309-c59e-4319-b63a-4dbfb0869b7b
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: August 2-4\, 2021\n📍 Location: Virtual\n⏰ Original D
  eadline (UTC-12): 2021-01-25 23:59:59\nCategory: 人工智能 (AI)\nCCF A
@@ -1820,8 +1834,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20210202T235959
 DTEND;TZID="UTC-12:00":20210203T000059
-DTSTAMP:20261226T065947Z
-UID:8888b6d2-0da8-4c61-9c47-33a2881fe55d
+DTSTAMP:20261227T065255Z
+UID:bdffa845-43a8-49f0-8db9-73ee1c682d37
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: August 2-4\, 2021\n📍 Location: Virtual\n⏰ Original D
  eadline (UTC-12): 2021-02-02 23:59:59\nCategory: 人工智能 (AI)\nCCF A
@@ -1834,8 +1848,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2022 Paper Deadline [ARR May cycle]
 DTSTART;TZID="UTC-12:00":20210515T235959
 DTEND;TZID="UTC-12:00":20210516T000059
-DTSTAMP:20261226T065947Z
-UID:8b1aae3e-e845-47db-a4b3-7f3e842aa036
+DTSTAMP:20261227T065255Z
+UID:115bb394-cfbb-4813-8d19-f0dc25471c4c
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: May 23-25\, 2022\n📍 Location: Dublin\, Ireland (Hybrid
  )\n⏰ Original Deadline (UTC-12): 2021-05-15 23:59:59\nCategory: 人工
@@ -1848,8 +1862,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2022 Paper Deadline [ARR June cycle]
 DTSTART;TZID="UTC-12:00":20210615T235959
 DTEND;TZID="UTC-12:00":20210616T000059
-DTSTAMP:20261226T065947Z
-UID:a6f52624-2ebe-4233-95c6-86f546b7beb0
+DTSTAMP:20261227T065255Z
+UID:5423c3ab-2247-4a08-8928-761b3029668c
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: May 23-25\, 2022\n📍 Location: Dublin\, Ireland (Hybrid
  )\n⏰ Original Deadline (UTC-12): 2021-06-15 23:59:59\nCategory: 人工
@@ -1862,8 +1876,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2022 Paper Deadline [ARR July cycle]
 DTSTART;TZID="UTC-12:00":20210715T235959
 DTEND;TZID="UTC-12:00":20210716T000059
-DTSTAMP:20261226T065947Z
-UID:31b5f9ae-87af-4ff3-b6cf-a85469accde0
+DTSTAMP:20261227T065255Z
+UID:cc631cf2-833e-4c9b-8243-14adac98192a
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: May 23-25\, 2022\n📍 Location: Dublin\, Ireland (Hybrid
  )\n⏰ Original Deadline (UTC-12): 2021-07-15 23:59:59\nCategory: 人工
@@ -1876,8 +1890,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2022 Paper Deadline [ARR August cycle]
 DTSTART;TZID="UTC-12:00":20210815T235959
 DTEND;TZID="UTC-12:00":20210816T000059
-DTSTAMP:20261226T065947Z
-UID:550c7f03-8bc3-4f1b-b3c9-23767ab4be7d
+DTSTAMP:20261227T065255Z
+UID:5a696e3c-ad0c-4bed-9afa-9d1e036dc7d2
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: May 23-25\, 2022\n📍 Location: Dublin\, Ireland (Hybrid
  )\n⏰ Original Deadline (UTC-12): 2021-08-15 23:59:59\nCategory: 人工
@@ -1890,8 +1904,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2022 Paper Deadline
 DTSTART;TZID="UTC-12:00":20210915T235959
 DTEND;TZID="UTC-12:00":20210916T000059
-DTSTAMP:20261226T065947Z
-UID:80204e07-ff97-4344-acf9-2f04664ef60e
+DTSTAMP:20261227T065255Z
+UID:e1f6c408-8a7d-4108-9383-ccee8a90db87
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: May 23-25\, 2022\n📍 Location: Dublin\, Ireland (Hybrid
  )\n⏰ Original Deadline (UTC-12): 2021-09-15 23:59:59\nCategory: 人工
@@ -1904,8 +1918,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2022 Paper Deadline
 DTSTART;TZID="UTC-12:00":20211015T235959
 DTEND;TZID="UTC-12:00":20211016T000059
-DTSTAMP:20261226T065947Z
-UID:4632475a-ea67-46fc-9adf-e614fd5c76e2
+DTSTAMP:20261227T065255Z
+UID:882c7ad5-bb35-4ef9-85ff-78269009e414
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: May 23-25\, 2022\n📍 Location: Dublin\, Ireland (Hybrid
  )\n⏰ Original Deadline (UTC-12): 2021-10-15 23:59:59\nCategory: 人工
@@ -1918,8 +1932,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2022 Paper Deadline [Final ARR submission]
 DTSTART;TZID="UTC-12:00":20211115T235959
 DTEND;TZID="UTC-12:00":20211116T000059
-DTSTAMP:20261226T065947Z
-UID:b6f81c5c-5d32-426d-b0c4-8eddcc0dfb5d
+DTSTAMP:20261227T065255Z
+UID:a902015c-84a8-45c2-8f7b-8016b8d37452
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: May 23-25\, 2022\n📍 Location: Dublin\, Ireland (Hybrid
  )\n⏰ Original Deadline (UTC-12): 2021-11-15 23:59:59\nCategory: 人工
@@ -1932,8 +1946,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2022 Paper Deadline [ARR commitment\; reviewed papers only]
 DTSTART;TZID="UTC-12:00":20220115T235959
 DTEND;TZID="UTC-12:00":20220116T000059
-DTSTAMP:20261226T065947Z
-UID:a8baa89e-4925-4cca-b218-a30c1616aeeb
+DTSTAMP:20261227T065255Z
+UID:fdb9a6bb-4aa3-4b18-9a45-5888ba2fa48f
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: May 23-25\, 2022\n📍 Location: Dublin\, Ireland (Hybrid
  )\n⏰ Original Deadline (UTC-12): 2022-01-15 23:59:59\nCategory: 人工
@@ -1946,8 +1960,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2023 Paper Deadline [ARR submission]
 DTSTART;TZID="UTC-12:00":20221215T235959
 DTEND;TZID="UTC-12:00":20221216T000059
-DTSTAMP:20261226T065947Z
-UID:0dbd0451-f786-4c49-b066-606cfd3a801f
+DTSTAMP:20261227T065255Z
+UID:111caa52-3c68-4b00-a58b-e53803698203
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 10-12\, 2023\n📍 Location: Toronto\, Canada (Hybri
  d)\n⏰ Original Deadline (UTC-12): 2022-12-15 23:59:59\nCategory: 人工
@@ -1960,8 +1974,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2023 Abstract Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20230113T235959
 DTEND;TZID="UTC-12:00":20230114T000059
-DTSTAMP:20261226T065947Z
-UID:edc12de0-f334-4081-b980-c264049cca46
+DTSTAMP:20261227T065255Z
+UID:4a061921-2d0b-4703-8a7e-d3a87bffdf5b
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 10-12\, 2023\n📍 Location: Toronto\, Canada (Hybri
  d)\n⏰ Original Deadline (UTC-12): 2023-01-13 23:59:59\nCategory: 人工
@@ -1974,8 +1988,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2023 Paper Deadline [Direct submission]
 DTSTART;TZID="UTC-12:00":20230120T235959
 DTEND;TZID="UTC-12:00":20230121T000059
-DTSTAMP:20261226T065947Z
-UID:afdd406c-de48-4d61-8a9f-710a64deb2a1
+DTSTAMP:20261227T065255Z
+UID:4c7271bf-c50a-49e4-ba00-fc5e7d760300
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 10-12\, 2023\n📍 Location: Toronto\, Canada (Hybri
  d)\n⏰ Original Deadline (UTC-12): 2023-01-20 23:59:59\nCategory: 人工
@@ -1988,8 +2002,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2023 Paper Deadline [ARR commitment\; reviewed papers only]
 DTSTART;TZID="UTC-12:00":20230317T235959
 DTEND;TZID="UTC-12:00":20230318T000059
-DTSTAMP:20261226T065947Z
-UID:77c91f0a-7fed-4494-96b5-628455167831
+DTSTAMP:20261227T065255Z
+UID:13aa629a-d111-489c-85a2-f97ed7a791d3
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 10-12\, 2023\n📍 Location: Toronto\, Canada (Hybri
  d)\n⏰ Original Deadline (UTC-12): 2023-03-17 23:59:59\nCategory: 人工
@@ -2002,8 +2016,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2024 Paper Deadline [ARR submission]
 DTSTART;TZID="UTC-12:00":20240215T235959
 DTEND;TZID="UTC-12:00":20240216T000059
-DTSTAMP:20261226T065947Z
-UID:84433f21-16e7-4fea-b99a-f3aac85a0f05
+DTSTAMP:20261227T065255Z
+UID:f9e0c688-31d4-4fcb-abb5-91677474c8a3
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: August 12-14\, 2024\n📍 Location: Bangkok\, Thailand\n
  ⏰ Original Deadline (UTC-12): 2024-02-15 23:59:59\nCategory: 人工智
@@ -2016,8 +2030,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2024 Paper Deadline [ARR commitment\; reviewed papers only]
 DTSTART;TZID="UTC-12:00":20240420T235959
 DTEND;TZID="UTC-12:00":20240421T000059
-DTSTAMP:20261226T065947Z
-UID:28840592-ddc6-4ce2-83c6-3e285010099c
+DTSTAMP:20261227T065255Z
+UID:71ac7cd4-62e4-41d0-8a2b-a6b1e317d943
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: August 12-14\, 2024\n📍 Location: Bangkok\, Thailand\n
  ⏰ Original Deadline (UTC-12): 2024-04-20 23:59:59\nCategory: 人工智
@@ -2030,8 +2044,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2025 Paper Deadline [ARR submission]
 DTSTART;TZID="UTC-12:00":20250215T235959
 DTEND;TZID="UTC-12:00":20250216T000059
-DTSTAMP:20261226T065947Z
-UID:1fb47b54-2778-43fd-a396-288bfb81b48b
+DTSTAMP:20261227T065255Z
+UID:d621c3d8-7885-41cf-969b-b2bec30481f9
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 28-30\, 2025\n📍 Location: Vienna\, Austria (Hybri
  d)\n⏰ Original Deadline (UTC-12): 2025-02-15 23:59:59\nCategory: 人工
@@ -2044,8 +2058,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2025 Paper Deadline [ARR commitment\; reviewed papers only]
 DTSTART;TZID="UTC-12:00":20250420T235959
 DTEND;TZID="UTC-12:00":20250421T000059
-DTSTAMP:20261226T065947Z
-UID:fe87b08f-24dd-4860-b815-a04f59160c62
+DTSTAMP:20261227T065255Z
+UID:f139fd16-7a85-4c09-9729-04dbdff3b00e
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 28-30\, 2025\n📍 Location: Vienna\, Austria (Hybri
  d)\n⏰ Original Deadline (UTC-12): 2025-04-20 23:59:59\nCategory: 人工
@@ -2058,8 +2072,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2026 Paper Deadline [ARR October cycle]
 DTSTART;TZID="UTC-12:00":20251006T235959
 DTEND;TZID="UTC-12:00":20251007T000059
-DTSTAMP:20261226T065947Z
-UID:6f405782-e689-4e20-aae2-0b4e156f4cef
+DTSTAMP:20261227T065255Z
+UID:3be4617e-2934-476c-8a09-72a4f30e14cb
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 5-7\, 2026\n📍 Location: San Diego\, California\, 
  United States (Hybrid)\n⏰ Original Deadline (UTC-12): 2025-10-06 23:59:5
@@ -2072,8 +2086,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2026 Paper Deadline [ARR January cycle]
 DTSTART;TZID="UTC-12:00":20260105T235959
 DTEND;TZID="UTC-12:00":20260106T000059
-DTSTAMP:20261226T065947Z
-UID:34b0445a-e2ab-4ccc-82fd-68fa0bf79369
+DTSTAMP:20261227T065255Z
+UID:81315d46-57b8-4b7e-87f5-7d663facac2b
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 5-7\, 2026\n📍 Location: San Diego\, California\, 
  United States (Hybrid)\n⏰ Original Deadline (UTC-12): 2026-01-05 23:59:5
@@ -2086,8 +2100,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2026 Paper Deadline [ARR commitment\; reviewed papers only]
 DTSTART;TZID="UTC-12:00":20260314T235959
 DTEND;TZID="UTC-12:00":20260315T000059
-DTSTAMP:20261226T065947Z
-UID:34900049-4d29-489b-852b-5c8e6ba9a5c1
+DTSTAMP:20261227T065255Z
+UID:c62f0294-f9da-44ff-a5f0-83b079af40d9
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: July 5-7\, 2026\n📍 Location: San Diego\, California\, 
  United States (Hybrid)\n⏰ Original Deadline (UTC-12): 2026-03-14 23:59:5
@@ -2100,8 +2114,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2027 Paper Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20270104T235959
 DTEND;TZID="UTC-12:00":20270105T000059
-DTSTAMP:20261226T065947Z
-UID:cbf4ba74-d00a-4a93-a1e6-ec9a8000713c
+DTSTAMP:20261227T065255Z
+UID:4b617291-160a-4d85-8d0a-cc865bf597e5
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: August 20-22\, 2027\n📍 Location: Kyoto\, Japan\n⏰ Or
  iginal Deadline (UTC-12): 2027-01-04 23:59:59\nCategory: 人工智能 (AI)
@@ -2114,8 +2128,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2027 Rebuttal Deadline [ARR Submission]
 DTSTART;TZID="UTC-12:00":20270218T235959
 DTEND;TZID="UTC-12:00":20270219T000059
-DTSTAMP:20261226T065947Z
-UID:063ec059-cd20-427e-b47d-a7c04a015997
+DTSTAMP:20261227T065255Z
+UID:67f142e4-a138-4ebf-b089-df59ada875a2
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: August 20-22\, 2027\n📍 Location: Kyoto\, Japan\n⏰ Or
  iginal Deadline (UTC-12): 2027-02-18 23:59:59\nCategory: 人工智能 (AI)
@@ -2128,8 +2142,8 @@ BEGIN:VEVENT
 SUMMARY:ACL 2027 Decision Notification [ARR Submission]
 DTSTART;TZID="UTC-12:00":20270507T235959
 DTEND;TZID="UTC-12:00":20270508T000059
-DTSTAMP:20261226T065947Z
-UID:6628106e-f9b3-4330-8d69-e5bb56ea3fe4
+DTSTAMP:20261227T065255Z
+UID:e27be5ed-ca1b-4416-b22e-285281fc10dd
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistic
  s\n🗓️ Date: August 20-22\, 2027\n📍 Location: Kyoto\, Japan\n⏰ Or
  iginal Deadline (UTC-12): 2027-05-07 23:59:59\nCategory: 人工智能 (AI)
@@ -2151,8 +2165,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2021 Abstract Deadline
 DTSTART;TZID="UTC-07:00":20210311T005900
 DTEND;TZID="UTC-07:00":20210311T010000
-DTSTAMP:20261226T065947Z
-UID:df48ee5d-1fcb-49fb-a138-d93474c81c3e
+DTSTAMP:20261227T065255Z
+UID:73cd3e78-3fdd-41e5-8c47-476dfd149426
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 12-15\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (UTC
  -7): 2021-03-11 00:59:00\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, T
@@ -2165,8 +2179,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2021 Paper Deadline
 DTSTART;TZID="UTC-07:00":20210317T235959
 DTEND;TZID="UTC-07:00":20210318T000059
-DTSTAMP:20261226T065947Z
-UID:d093d220-2bef-4fd5-ae4b-12ce78328887
+DTSTAMP:20261227T065255Z
+UID:ac7497fa-e396-480b-bd86-a9cbaa2fe57b
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 12-15\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (UTC
  -7): 2021-03-17 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, T
@@ -2179,8 +2193,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2023 Paper Deadline
 DTSTART:20230308T235959Z
 DTEND:20230309T000059Z
-DTSTAMP:20261226T065947Z
-UID:cf5e68be-41fd-4691-99ed-9a17c40d4756
+DTSTAMP:20261227T065255Z
+UID:98aa75c0-16ed-461b-8c76-677f83317c0f
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 4-6\, 2023\n📍 Location: Paris\n⏰ Original Deadline (UTC+0):
   2023-03-08 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL
@@ -2193,8 +2207,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2025 Abstract Deadline
 DTSTART:20250304T095959Z
 DTEND:20250304T100059Z
-DTSTAMP:20261226T065947Z
-UID:52418e8d-6f55-4946-8ac4-6db7e6116ab8
+DTSTAMP:20261227T065255Z
+UID:119ef26c-525b-4836-8b27-67e3fd086f51
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 21-23\, 2025\n📍 Location: Honolulu\, Hawaii (Hybrid)\n⏰ Ori
  ginal Deadline (UTC+0): 2025-03-04 09:59:59\nCategory: 人工智能 (AI)\n
@@ -2207,8 +2221,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2025 Paper Deadline
 DTSTART:20250308T095959Z
 DTEND:20250308T100059Z
-DTSTAMP:20261226T065947Z
-UID:7386be29-2973-405c-b493-4c4673d3fec6
+DTSTAMP:20261227T065255Z
+UID:2adf8225-f0a2-453e-8725-111a30dd0b6b
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 21-23\, 2025\n📍 Location: Honolulu\, Hawaii (Hybrid)\n⏰ Ori
  ginal Deadline (UTC+0): 2025-03-08 09:59:59\nCategory: 人工智能 (AI)\n
@@ -2221,8 +2235,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2027 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20270304T235959
 DTEND;TZID="UTC-12:00":20270305T000059
-DTSTAMP:20261226T065947Z
-UID:3a95aa1a-44d0-41eb-9cdc-17bd524de642
+DTSTAMP:20261227T065255Z
+UID:1b52de53-fe1d-440c-bc61-edcdfd86bd22
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 5-7\, 2027\n📍 Location: Hong Kong\, China\n⏰ Original Deadl
  ine (AoE): 2027-03-04 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE 
@@ -2235,8 +2249,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20270311T235959
 DTEND;TZID="UTC-12:00":20270312T000059
-DTSTAMP:20261226T065947Z
-UID:959b42db-9bf2-45da-af9b-3e96d219c497
+DTSTAMP:20261227T065255Z
+UID:88dda02f-b789-42de-adc7-89f3d21b3f1f
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 5-7\, 2027\n📍 Location: Hong Kong\, China\n⏰ Original Deadl
  ine (AoE): 2027-03-11 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE 
@@ -2249,8 +2263,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2027 Rebuttal Deadline
 DTSTART;TZID="UTC-12:00":20270512T235959
 DTEND;TZID="UTC-12:00":20270513T000059
-DTSTAMP:20261226T065947Z
-UID:8c08cfa4-6c4f-4ca9-bcf4-ebe947f789cb
+DTSTAMP:20261227T065255Z
+UID:11164cd2-fff2-4792-bea5-ba612ebf45be
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 5-7\, 2027\n📍 Location: Hong Kong\, China\n⏰ Original Deadl
  ine (AoE): 2027-05-12 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE 
@@ -2263,8 +2277,8 @@ BEGIN:VEVENT
 SUMMARY:ICCV 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20270609T235959
 DTEND;TZID="UTC-12:00":20270610T000059
-DTSTAMP:20261226T065947Z
-UID:8f20b3f1-4e42-4156-bdf9-3c028ff751c0
+DTSTAMP:20261227T065255Z
+UID:e52432b1-1ef7-4276-b7a7-432b952806ed
 DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ Date
  : October 5-7\, 2027\n📍 Location: Hong Kong\, China\n⏰ Original Deadl
  ine (AoE): 2027-06-09 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE 
@@ -2277,8 +2291,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2021 Abstract Deadline [Regular round]
 DTSTART;TZID="UTC-12:00":20200901T235959
 DTEND;TZID="UTC-12:00":20200902T000059
-DTSTAMP:20261226T065947Z
-UID:43e149ef-bbd7-444c-8063-63b98dfd436d
+DTSTAMP:20261227T065255Z
+UID:b8aac814-83e2-443d-bfcb-3e1c6efc3dd2
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 4-7\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (UTC-12): 2
  020-09-01 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL A
@@ -2291,8 +2305,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2021 Paper Deadline [Regular round]
 DTSTART;TZID="UTC-12:00":20200909T235959
 DTEND;TZID="UTC-12:00":20200910T000059
-DTSTAMP:20261226T065947Z
-UID:71ad3067-7468-4d91-8cf1-fd9b4bbec14b
+DTSTAMP:20261227T065255Z
+UID:4cd1711b-2715-48ef-b906-623a77a04b6b
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 4-7\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (UTC-12): 2
  020-09-09 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL A
@@ -2305,8 +2319,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2021 Abstract Deadline [NeurIPS/EMNLP fast track]
 DTSTART;TZID="UTC-12:00":20200929T235959
 DTEND;TZID="UTC-12:00":20200930T000059
-DTSTAMP:20261226T065947Z
-UID:e41729c5-32ee-4987-91dc-df796a7687b6
+DTSTAMP:20261227T065255Z
+UID:26f218c6-7baf-4f2c-9425-6cb4f5daa9ea
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 4-7\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (UTC-12): 2
  020-09-29 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL A
@@ -2319,8 +2333,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2021 Paper Deadline [NeurIPS/EMNLP fast track]
 DTSTART;TZID="UTC-12:00":20200929T235959
 DTEND;TZID="UTC-12:00":20200930T000059
-DTSTAMP:20261226T065947Z
-UID:89d42ad4-8a15-40c7-a963-278ec1441538
+DTSTAMP:20261227T065255Z
+UID:18824884-7956-4e95-a8a3-ea75c75b50e6
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 4-7\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (UTC-12): 2
  020-09-29 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL A
@@ -2333,8 +2347,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2022 Abstract Deadline [Regular round]
 DTSTART;TZID="UTC-12:00":20210830T235959
 DTEND;TZID="UTC-12:00":20210831T000059
-DTSTAMP:20261226T065947Z
-UID:3c255c2d-3b0a-4ac2-823e-7ee22f79dade
+DTSTAMP:20261227T065255Z
+UID:fbe19eed-eb33-424f-8a69-d215dda7c9f0
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 24-27\, 2022\n📍 Location: Virtual\n⏰ Original Deadline (UTC-12):
   2021-08-30 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL
@@ -2347,8 +2361,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2022 Paper Deadline [Regular round]
 DTSTART;TZID="UTC-12:00":20210908T235959
 DTEND;TZID="UTC-12:00":20210909T000059
-DTSTAMP:20261226T065947Z
-UID:f80a201a-891d-4f24-b338-db0080ed2fba
+DTSTAMP:20261227T065255Z
+UID:887fc7d2-addd-416d-aa2f-585b8c0c9ecb
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 24-27\, 2022\n📍 Location: Virtual\n⏰ Original Deadline (UTC-12):
   2021-09-08 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL
@@ -2361,8 +2375,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2022 Abstract Deadline [NeurIPS fast track]
 DTSTART;TZID="UTC-12:00":20211001T235959
 DTEND;TZID="UTC-12:00":20211002T000059
-DTSTAMP:20261226T065947Z
-UID:8a0c979d-c17d-4a89-89b1-5f2cd48defd5
+DTSTAMP:20261227T065255Z
+UID:e9040cc5-4e08-4f9c-b251-2f34f176f927
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 24-27\, 2022\n📍 Location: Virtual\n⏰ Original Deadline (UTC-12):
   2021-10-01 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL
@@ -2375,8 +2389,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2022 Paper Deadline [NeurIPS fast track]
 DTSTART;TZID="UTC-12:00":20211001T235959
 DTEND;TZID="UTC-12:00":20211002T000059
-DTSTAMP:20261226T065947Z
-UID:6606b521-3eca-4010-96b8-8711665f5192
+DTSTAMP:20261227T065255Z
+UID:143db5a5-1567-4f5a-b3f4-01d68281f6b1
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 24-27\, 2022\n📍 Location: Virtual\n⏰ Original Deadline (UTC-12):
   2021-10-01 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THCPL
@@ -2389,8 +2403,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2023 Abstract Deadline [Regular round]
 DTSTART;TZID="UTC-12:00":20220808T235959
 DTEND;TZID="UTC-12:00":20220809T000059
-DTSTAMP:20261226T065947Z
-UID:712dc3b0-2d22-4d05-b0f4-97343eeac18b
+DTSTAMP:20261227T065255Z
+UID:7e2a465b-d326-4fd4-9bbf-84b2273a9217
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 9-12\, 2023\n📍 Location: Washington\, DC\, USA\n⏰ Original Deadl
  ine (UTC-12): 2022-08-08 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CO
@@ -2403,8 +2417,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2023 Paper Deadline [Regular round]
 DTSTART;TZID="UTC-12:00":20220815T235959
 DTEND;TZID="UTC-12:00":20220816T000059
-DTSTAMP:20261226T065947Z
-UID:26adc63e-d8b9-4607-b639-0160477b5011
+DTSTAMP:20261227T065255Z
+UID:61b52fad-f9d5-4d89-be6a-5f5058519c99
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 9-12\, 2023\n📍 Location: Washington\, DC\, USA\n⏰ Original Deadl
  ine (UTC-12): 2022-08-15 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CO
@@ -2417,8 +2431,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2023 Abstract Deadline [NeurIPS fast track]
 DTSTART;TZID="UTC-12:00":20220916T235959
 DTEND;TZID="UTC-12:00":20220917T000059
-DTSTAMP:20261226T065947Z
-UID:cb59fda1-814e-4a54-81ab-771f8d0b217d
+DTSTAMP:20261227T065255Z
+UID:2a4f0547-cc3b-4d2d-a1c8-48af206e206a
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 9-12\, 2023\n📍 Location: Washington\, DC\, USA\n⏰ Original Deadl
  ine (UTC-12): 2022-09-16 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CO
@@ -2431,8 +2445,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2023 Paper Deadline [NeurIPS fast track]
 DTSTART;TZID="UTC-12:00":20220916T235959
 DTEND;TZID="UTC-12:00":20220917T000059
-DTSTAMP:20261226T065947Z
-UID:2234326b-9d71-4803-8f5a-06fec426247d
+DTSTAMP:20261227T065255Z
+UID:dbfd9b92-7090-4239-8d21-3e8d905fdf3f
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 9-12\, 2023\n📍 Location: Washington\, DC\, USA\n⏰ Original Deadl
  ine (UTC-12): 2022-09-16 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CO
@@ -2445,8 +2459,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2024 Abstract Deadline [Regular round]
 DTSTART;TZID="UTC-12:00":20230808T235959
 DTEND;TZID="UTC-12:00":20230809T000059
-DTSTAMP:20261226T065947Z
-UID:ba489b73-21bb-4b85-a578-ffdcd222d5f0
+DTSTAMP:20261227T065255Z
+UID:02d5e952-3de1-4fab-a3ec-04dd8cc9a2ef
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 22-25\, 2024\n📍 Location: Vancouver\, British Columbia\, Canada\n
  ⏰ Original Deadline (UTC-12): 2023-08-08 23:59:59\nCategory: 人工智
@@ -2459,8 +2473,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2024 Paper Deadline [Regular round]
 DTSTART;TZID="UTC-12:00":20230815T235959
 DTEND;TZID="UTC-12:00":20230816T000059
-DTSTAMP:20261226T065947Z
-UID:42e0787f-6004-435c-9da5-9977a2d243c0
+DTSTAMP:20261227T065255Z
+UID:920f4a14-b05b-4260-880c-9a9c9685f942
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 22-25\, 2024\n📍 Location: Vancouver\, British Columbia\, Canada\n
  ⏰ Original Deadline (UTC-12): 2023-08-15 23:59:59\nCategory: 人工智
@@ -2473,8 +2487,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2024 Abstract Deadline [NeurIPS fast track]
 DTSTART;TZID="UTC-12:00":20230925T235959
 DTEND;TZID="UTC-12:00":20230926T000059
-DTSTAMP:20261226T065947Z
-UID:981c7fde-3997-47a7-aa12-cf2dfb719c01
+DTSTAMP:20261227T065255Z
+UID:c6c4a56e-7432-4ae3-bba0-8924b02ed7e2
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 22-25\, 2024\n📍 Location: Vancouver\, British Columbia\, Canada\n
  ⏰ Original Deadline (UTC-12): 2023-09-25 23:59:59\nCategory: 人工智
@@ -2487,8 +2501,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2024 Paper Deadline [NeurIPS fast track]
 DTSTART;TZID="UTC-12:00":20230925T235959
 DTEND;TZID="UTC-12:00":20230926T000059
-DTSTAMP:20261226T065947Z
-UID:8948009b-a021-47e1-84a2-fe560e223bc2
+DTSTAMP:20261227T065255Z
+UID:bc20105d-3910-4e98-b940-ea2691294789
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 22-25\, 2024\n📍 Location: Vancouver\, British Columbia\, Canada\n
  ⏰ Original Deadline (UTC-12): 2023-09-25 23:59:59\nCategory: 人工智
@@ -2501,8 +2515,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2025 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20240807T235959
 DTEND;TZID="UTC-12:00":20240808T000059
-DTSTAMP:20261226T065947Z
-UID:d340d504-d629-4aae-b3bd-0816658e2088
+DTSTAMP:20261227T065255Z
+UID:0b6c6fee-1b1f-4aa1-84ca-f89c4bc22eca
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 27-March 2\, 2025\n📍 Location: PHILADELPHIA\, PENNSYLVANIA\, USA\n
  ⏰ Original Deadline (UTC-12): 2024-08-07 23:59:59\nCategory: 人工智
@@ -2515,8 +2529,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2025 Paper Deadline
 DTSTART;TZID="UTC-12:00":20240815T235959
 DTEND;TZID="UTC-12:00":20240816T000059
-DTSTAMP:20261226T065947Z
-UID:db2168a7-443d-42ae-bdc8-12a11af6788f
+DTSTAMP:20261227T065255Z
+UID:99549164-0e07-49f2-ae4d-36a080dd42d0
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 27-March 2\, 2025\n📍 Location: PHILADELPHIA\, PENNSYLVANIA\, USA\n
  ⏰ Original Deadline (UTC-12): 2024-08-15 23:59:59\nCategory: 人工智
@@ -2529,8 +2543,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2026 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20250725T235959
 DTEND;TZID="UTC-12:00":20250726T000059
-DTSTAMP:20261226T065947Z
-UID:97f7340b-1193-4ec1-b205-156822f5d71c
+DTSTAMP:20261227T065255Z
+UID:da8e9b97-979c-4769-98c0-57e28b16ddbc
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Janu
  ary 22-25\, 2026\n📍 Location: Singapore EXPO\n⏰ Original Deadline (UT
  C-12): 2025-07-25 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\,
@@ -2543,8 +2557,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20250801T235959
 DTEND;TZID="UTC-12:00":20250802T000059
-DTSTAMP:20261226T065947Z
-UID:92449b5b-14f5-4265-a091-b18728964e0d
+DTSTAMP:20261227T065255Z
+UID:8dd591c8-c651-4ccf-99c2-973d63aec20e
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Janu
  ary 22-25\, 2026\n📍 Location: Singapore EXPO\n⏰ Original Deadline (UT
  C-12): 2025-08-01 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\,
@@ -2557,8 +2571,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2027 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20260721T235959
 DTEND;TZID="UTC-12:00":20260722T000059
-DTSTAMP:20261226T065947Z
-UID:549d3022-186e-4ff8-8af6-89e1096ed531
+DTSTAMP:20261227T065255Z
+UID:8c811c25-3132-4dbb-98a9-2dcd9c5a35b6
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 16-23\, 2027\n📍 Location: Montréal\, Québec\, Canada\n⏰ Origin
  al Deadline (UTC-12): 2026-07-21 23:59:59\nCategory: 人工智能 (AI)\nCC
@@ -2571,8 +2585,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20260728T235959
 DTEND;TZID="UTC-12:00":20260729T000059
-DTSTAMP:20261226T065947Z
-UID:82250164-31b2-473e-a9e8-7c656c37ffa9
+DTSTAMP:20261227T065255Z
+UID:5f54cb3c-24bc-4a77-92ff-04d6e6d29d1d
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 16-23\, 2027\n📍 Location: Montréal\, Québec\, Canada\n⏰ Origin
  al Deadline (UTC-12): 2026-07-28 23:59:59\nCategory: 人工智能 (AI)\nCC
@@ -2585,8 +2599,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2027 Rebuttal Deadline
 DTSTART;TZID="UTC-12:00":20261031T235959
 DTEND;TZID="UTC-12:00":20261101T000059
-DTSTAMP:20261226T065947Z
-UID:e8da8123-eb92-4e63-a1eb-6a0962974374
+DTSTAMP:20261227T065255Z
+UID:aa2ac7a0-54d0-476e-a97e-a624d0b9e370
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 16-23\, 2027\n📍 Location: Montréal\, Québec\, Canada\n⏰ Origin
  al Deadline (UTC-12): 2026-10-31 23:59:59\nCategory: 人工智能 (AI)\nCC
@@ -2599,8 +2613,8 @@ BEGIN:VEVENT
 SUMMARY:AAAI 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20261130T235959
 DTEND;TZID="UTC-12:00":20261201T000059
-DTSTAMP:20261226T065947Z
-UID:24ffa710-bd92-47f6-81de-85852fb5f4cb
+DTSTAMP:20261227T065255Z
+UID:c1a15454-f236-4ea1-af68-afdca6a04c2a
 DESCRIPTION:AAAI Conference on Artificial Intelligence\n🗓️ Date: Febr
  uary 16-23\, 2027\n📍 Location: Montréal\, Québec\, Canada\n⏰ Origin
  al Deadline (UTC-12): 2026-11-30 23:59:59\nCategory: 人工智能 (AI)\nCC
@@ -2613,8 +2627,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2021 Abstract Deadline
 DTSTART;TZID="UTC-08:00":20201109T235959
 DTEND;TZID="UTC-08:00":20201110T000059
-DTSTAMP:20261226T065947Z
-UID:3b81694c-a8ed-4e1b-8945-59f540e6c201
+DTSTAMP:20261227T065255Z
+UID:06819e30-79f1-452f-8c7e-6cf91d4322d4
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 21-24\, 2021\n📍 Location: Virtual\n⏰ Original De
  adline (UTC-8): 2020-11-09 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, 
@@ -2627,8 +2641,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2021 Paper Deadline
 DTSTART;TZID="UTC-08:00":20201116T235959
 DTEND;TZID="UTC-08:00":20201117T000059
-DTSTAMP:20261226T065947Z
-UID:47819fce-87b1-4ca3-abc6-f5fba9e4e4a5
+DTSTAMP:20261227T065255Z
+UID:9a2d41ca-2543-41ea-9a2f-4aeb84545673
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 21-24\, 2021\n📍 Location: Virtual\n⏰ Original De
  adline (UTC-8): 2020-11-16 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, 
@@ -2641,8 +2655,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2022 Abstract Deadline
 DTSTART;TZID="UTC-08:00":20211109T235959
 DTEND;TZID="UTC-08:00":20211110T000059
-DTSTAMP:20261226T065947Z
-UID:efd27f1a-916d-460e-b222-b3844b2e11f8
+DTSTAMP:20261227T065255Z
+UID:4a07975a-9173-43b0-8d5f-ff2f0c6c0359
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 21-24 and 28 (virtual posters)\, 2022\n📍 Location:
   New Orleans\, Louisiana (Hybrid)\n⏰ Original Deadline (UTC-8): 2021-11-
@@ -2656,8 +2670,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2022 Paper Deadline
 DTSTART;TZID="UTC-08:00":20211118T115900
 DTEND;TZID="UTC-08:00":20211118T120000
-DTSTAMP:20261226T065947Z
-UID:74065f58-032b-432b-9535-bad2c88d3a5c
+DTSTAMP:20261227T065255Z
+UID:ed42d554-8316-4a9b-a8dd-403484dee8db
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 21-24 and 28 (virtual posters)\, 2022\n📍 Location:
   New Orleans\, Louisiana (Hybrid)\n⏰ Original Deadline (UTC-8): 2021-11-
@@ -2671,8 +2685,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2023 Abstract Deadline
 DTSTART;TZID="UTC-08:00":20221104T225900
 DTEND;TZID="UTC-08:00":20221104T230000
-DTSTAMP:20261226T065947Z
-UID:0a92bce5-6d77-4de9-915a-a69a5d8be757
+DTSTAMP:20261227T065255Z
+UID:4fce21e8-ab72-435f-a3a9-115629ba9b71
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 20-22\, 2023\n📍 Location: Vancouver\, Canada (Hybr
  id)\n⏰ Original Deadline (UTC-8): 2022-11-04 22:59:00\nCategory: 人工
@@ -2685,8 +2699,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2023 Paper Deadline
 DTSTART;TZID="UTC-08:00":20221111T235959
 DTEND;TZID="UTC-08:00":20221112T000059
-DTSTAMP:20261226T065947Z
-UID:614dd6a7-c1f9-4b22-8ab1-b2449d487574
+DTSTAMP:20261227T065255Z
+UID:407d36c6-687a-4d18-a49f-bcd970961b02
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 20-22\, 2023\n📍 Location: Vancouver\, Canada (Hybr
  id)\n⏰ Original Deadline (UTC-8): 2022-11-11 23:59:59\nCategory: 人工
@@ -2699,8 +2713,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2024 Abstract Deadline
 DTSTART;TZID="UTC-08:00":20231103T225900
 DTEND;TZID="UTC-08:00":20231103T230000
-DTSTAMP:20261226T065947Z
-UID:6ede7ba6-681e-49f9-9075-d4d71f2beadf
+DTSTAMP:20261227T065255Z
+UID:953b8512-15b0-440e-872e-e3738609aeed
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 19-21\, 2024\n📍 Location: Seattle\, USA (Hybrid)\n
  ⏰ Original Deadline (UTC-8): 2023-11-03 22:59:00\nCategory: 人工智能
@@ -2713,8 +2727,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2024 Paper Deadline
 DTSTART;TZID="UTC-08:00":20231117T235959
 DTEND;TZID="UTC-08:00":20231118T000059
-DTSTAMP:20261226T065947Z
-UID:d121a5c3-a57b-45cc-ad90-49ee5dd891a5
+DTSTAMP:20261227T065255Z
+UID:6c71353c-0143-4cf6-a53a-f26338ae4f30
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 19-21\, 2024\n📍 Location: Seattle\, USA (Hybrid)\n
  ⏰ Original Deadline (UTC-8): 2023-11-17 23:59:59\nCategory: 人工智能
@@ -2727,8 +2741,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2025 Abstract Deadline
 DTSTART;TZID="UTC-08:00":20241107T235959
 DTEND;TZID="UTC-08:00":20241108T000059
-DTSTAMP:20261226T065947Z
-UID:dc4d1fdd-fe2c-4e03-bf3f-f24b3067e4c0
+DTSTAMP:20261227T065255Z
+UID:8b6d397a-2597-4b14-b5b5-7b8ed3c6502f
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 13-15\, 2025\n📍 Location: Nashville\, Tennessee\, 
  USA (Hybrid)\n⏰ Original Deadline (UTC-8): 2024-11-07 23:59:59\nCategory
@@ -2742,8 +2756,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2025 Paper Deadline
 DTSTART;TZID="UTC-08:00":20241114T235959
 DTEND;TZID="UTC-08:00":20241115T000059
-DTSTAMP:20261226T065947Z
-UID:58de877b-8796-4090-9dea-f946ec84b289
+DTSTAMP:20261227T065255Z
+UID:9ef790a1-cc84-413e-87b7-52339909c5f8
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 13-15\, 2025\n📍 Location: Nashville\, Tennessee\, 
  USA (Hybrid)\n⏰ Original Deadline (UTC-8): 2024-11-14 23:59:59\nCategory
@@ -2757,8 +2771,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2026 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20251107T235959
 DTEND;TZID="UTC-12:00":20251108T000059
-DTSTAMP:20261226T065947Z
-UID:c9ef58cc-ca41-40ca-a351-9807c04aa218
+DTSTAMP:20261227T065255Z
+UID:77ddeeec-9a35-45ba-bf06-f350b672331f
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 5-7\, 2026\n📍 Location: Denver\, Colorado\, United
   States (Hybrid)\n⏰ Original Deadline (UTC-12): 2025-11-07 23:59:59\nCat
@@ -2772,8 +2786,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20251113T235959
 DTEND;TZID="UTC-12:00":20251114T000059
-DTSTAMP:20261226T065947Z
-UID:2f18d5f5-4870-42f4-b97f-58360aa598e9
+DTSTAMP:20261227T065255Z
+UID:b6ae669b-8f8b-460d-96af-12447ed0cdee
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 5-7\, 2026\n📍 Location: Denver\, Colorado\, United
   States (Hybrid)\n⏰ Original Deadline (UTC-12): 2025-11-13 23:59:59\nCat
@@ -2787,8 +2801,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2027 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20261110T235959
 DTEND;TZID="UTC-12:00":20261111T000059
-DTSTAMP:20261226T065947Z
-UID:89c9ef30-6a36-43ee-95d8-a012c6eb8f2d
+DTSTAMP:20261227T065255Z
+UID:3de8f03a-604c-4abe-a63b-d16fdeeb424e
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 22-24\, 2027\n📍 Location: Seattle\, WA\, United St
  ates\n⏰ Original Deadline (UTC-12): 2026-11-10 23:59:59\nCategory: 人
@@ -2801,8 +2815,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20261116T235959
 DTEND;TZID="UTC-12:00":20261117T000059
-DTSTAMP:20261226T065947Z
-UID:2b0e5454-e3cf-4694-8e04-de0e733fe71e
+DTSTAMP:20261227T065255Z
+UID:071f2298-6e06-4cbd-a1f3-37dc242d8d33
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 22-24\, 2027\n📍 Location: Seattle\, WA\, United St
  ates\n⏰ Original Deadline (UTC-12): 2026-11-16 23:59:59\nCategory: 人
@@ -2815,8 +2829,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2027 Rebuttal Deadline
 DTSTART;TZID="UTC-12:00":20270201T235959
 DTEND;TZID="UTC-12:00":20270202T000059
-DTSTAMP:20261226T065947Z
-UID:76e0a7ca-0137-47f1-9291-dcb8b7022855
+DTSTAMP:20261227T065255Z
+UID:415b1793-ef92-4f4e-a52e-f5590c1f429f
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 22-24\, 2027\n📍 Location: Seattle\, WA\, United St
  ates\n⏰ Original Deadline (UTC-12): 2027-02-01 23:59:59\nCategory: 人
@@ -2829,8 +2843,8 @@ BEGIN:VEVENT
 SUMMARY:CVPR 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20270225T235959
 DTEND;TZID="UTC-12:00":20270226T000059
-DTSTAMP:20261226T065947Z
-UID:224a4058-4f10-43b3-8142-dddc218d7950
+DTSTAMP:20261227T065255Z
+UID:118d41c0-8712-4e93-906a-b6a23adc4c36
 DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  \n🗓️ Date: June 22-24\, 2027\n📍 Location: Seattle\, WA\, United St
  ates\n⏰ Original Deadline (UTC-12): 2027-02-25 23:59:59\nCategory: 人
@@ -2843,8 +2857,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2021 Abstract Deadline
 DTSTART;TZID="UTC-07:00":20200928T080000
 DTEND;TZID="UTC-07:00":20200928T080100
-DTSTAMP:20261226T065947Z
-UID:596c2c66-abaa-403e-ac25-124693e4c923
+DTSTAMP:20261227T065255Z
+UID:1c9b4da8-636f-49da-bc56-54d46b315efe
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: May 3-7\, 2021\n📍 Location: Virtual conference\n⏰ Original Dead
  line (UTC-7): 2020-09-28 08:00:00\nCategory: 人工智能 (AI)\nCCF A\, CO
@@ -2857,8 +2871,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2021 Paper Deadline
 DTSTART;TZID="UTC-07:00":20201002T080000
 DTEND;TZID="UTC-07:00":20201002T080100
-DTSTAMP:20261226T065947Z
-UID:2e1392e3-611c-424a-8dd0-f8fcd28f34cb
+DTSTAMP:20261227T065255Z
+UID:a6faba51-cd94-48c1-ace2-8853f8681b6f
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: May 3-7\, 2021\n📍 Location: Virtual conference\n⏰ Original Dead
  line (UTC-7): 2020-10-02 08:00:00\nCategory: 人工智能 (AI)\nCCF A\, CO
@@ -2871,8 +2885,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2022 Abstract Deadline
 DTSTART;TZID="UTC-07:00":20210928T170000
 DTEND;TZID="UTC-07:00":20210928T170100
-DTSTAMP:20261226T065947Z
-UID:f4270c02-53d4-4117-ac17-66ef4680364c
+DTSTAMP:20261227T065255Z
+UID:f5bf1af0-87d0-48e0-a08a-158759d40f01
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 25-29\, 2022\n📍 Location: Virtual conference\n⏰ Original 
  Deadline (UTC-7): 2021-09-28 17:00:00\nCategory: 人工智能 (AI)\nCCF A
@@ -2885,8 +2899,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2022 Paper Deadline
 DTSTART;TZID="UTC-07:00":20211005T170000
 DTEND;TZID="UTC-07:00":20211005T170100
-DTSTAMP:20261226T065947Z
-UID:7ada9b38-8cdf-4163-b913-3641cb5514c2
+DTSTAMP:20261227T065255Z
+UID:873df6fc-2d6a-429b-b015-4baff0746e42
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 25-29\, 2022\n📍 Location: Virtual conference\n⏰ Original 
  Deadline (UTC-7): 2021-10-05 17:00:00\nCategory: 人工智能 (AI)\nCCF A
@@ -2899,8 +2913,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2023 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20220921T235959
 DTEND;TZID="UTC-12:00":20220922T000059
-DTSTAMP:20261226T065947Z
-UID:704c285c-f20a-434d-ba09-5005fd46be54
+DTSTAMP:20261227T065255Z
+UID:8af2b9ef-7c6a-4ccf-840e-6d955b176e6b
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: May 01-04\, 2023\n📍 Location: Kigali\, Rwanda (Hybrid)\n⏰ Origi
  nal Deadline (UTC-12): 2022-09-21 23:59:59\nCategory: 人工智能 (AI)\nC
@@ -2913,8 +2927,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2023 Paper Deadline
 DTSTART;TZID="UTC-12:00":20220928T235959
 DTEND;TZID="UTC-12:00":20220929T000059
-DTSTAMP:20261226T065947Z
-UID:680b63ef-6a22-41a5-9bde-f726d0238051
+DTSTAMP:20261227T065255Z
+UID:08f70a14-15e6-452b-bafb-0f05cd6d33b7
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: May 01-04\, 2023\n📍 Location: Kigali\, Rwanda (Hybrid)\n⏰ Origi
  nal Deadline (UTC-12): 2022-09-28 23:59:59\nCategory: 人工智能 (AI)\nC
@@ -2927,8 +2941,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2024 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20230923T235959
 DTEND;TZID="UTC-12:00":20230924T000059
-DTSTAMP:20261226T065947Z
-UID:8c64d959-2772-47e8-bf37-2dd6a792cc61
+DTSTAMP:20261227T065255Z
+UID:c55f6a70-8a88-4266-bb32-409a27c7d047
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: May 07-10\, 2024\n📍 Location: Vienna\, Austria\n⏰ Original Dead
  line (UTC-12): 2023-09-23 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, C
@@ -2941,8 +2955,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2024 Paper Deadline
 DTSTART;TZID="UTC-12:00":20230928T235959
 DTEND;TZID="UTC-12:00":20230929T000059
-DTSTAMP:20261226T065947Z
-UID:009260ec-57f6-4069-8278-d61c428e62b7
+DTSTAMP:20261227T065255Z
+UID:e1c579dc-5c20-4df6-b2d2-6fe8e993dcbf
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: May 07-10\, 2024\n📍 Location: Vienna\, Austria\n⏰ Original Dead
  line (UTC-12): 2023-09-28 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, C
@@ -2955,8 +2969,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2025 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20240927T235959
 DTEND;TZID="UTC-12:00":20240928T000059
-DTSTAMP:20261226T065947Z
-UID:c3113728-259f-402b-9460-4cc8b64ee919
+DTSTAMP:20261227T065255Z
+UID:4c904413-6691-4631-a70e-f19a553b442b
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 24-26\, 2025\n📍 Location: Singapore\n⏰ Original Deadline 
  (UTC-12): 2024-09-27 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A
@@ -2969,8 +2983,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2025 Paper Deadline
 DTSTART;TZID="UTC-12:00":20241001T235959
 DTEND;TZID="UTC-12:00":20241002T000059
-DTSTAMP:20261226T065947Z
-UID:f5b4529d-9f85-4c8a-b853-ebe113534675
+DTSTAMP:20261227T065255Z
+UID:430ae9cc-7d19-419b-a04d-5b3f2f77ce89
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 24-26\, 2025\n📍 Location: Singapore\n⏰ Original Deadline 
  (UTC-12): 2024-10-01 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A
@@ -2983,8 +2997,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2026 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20250919T235959
 DTEND;TZID="UTC-12:00":20250920T000059
-DTSTAMP:20261226T065947Z
-UID:b26bea7e-eaaf-4bb3-8a79-5bf71a57f573
+DTSTAMP:20261227T065255Z
+UID:4b5a825a-ad19-4588-a7e7-892b70fa59c6
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 23-25\, 2026\n📍 Location: Rio de Janeiro\, Brazil\n⏰ Orig
  inal Deadline (AoE): 2025-09-19 23:59:59\nCategory: 人工智能 (AI)\nCCF
@@ -2997,8 +3011,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20250924T235959
 DTEND;TZID="UTC-12:00":20250925T000059
-DTSTAMP:20261226T065947Z
-UID:95684fc9-5795-4884-aaad-81e92ae447af
+DTSTAMP:20261227T065255Z
+UID:76fad4e4-f94b-4c6d-bffa-212334cef6de
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 23-25\, 2026\n📍 Location: Rio de Janeiro\, Brazil\n⏰ Orig
  inal Deadline (AoE): 2025-09-24 23:59:59\nCategory: 人工智能 (AI)\nCCF
@@ -3011,8 +3025,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2027 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20260918T235959
 DTEND;TZID="UTC-12:00":20260919T000059
-DTSTAMP:20261226T065947Z
-UID:80ce3710-3c8d-4fc2-b93a-06dc357fe9b7
+DTSTAMP:20261227T065255Z
+UID:f731a721-74ec-4dbc-bfff-78dd2fb95065
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 26-28\, 2027\n📍 Location: San Francisco\, CA\, USA\n⏰ Ori
  ginal Deadline (AoE): 2026-09-18 23:59:59\nCategory: 人工智能 (AI)\nCC
@@ -3025,8 +3039,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20260925T235959
 DTEND;TZID="UTC-12:00":20260926T000059
-DTSTAMP:20261226T065947Z
-UID:345828f8-4a56-4228-b3b3-ea31f87b0cac
+DTSTAMP:20261227T065255Z
+UID:f92c6c71-9c8d-4fe5-a8a1-2a3657e90aa8
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 26-28\, 2027\n📍 Location: San Francisco\, CA\, USA\n⏰ Ori
  ginal Deadline (AoE): 2026-09-25 23:59:59\nCategory: 人工智能 (AI)\nCC
@@ -3039,8 +3053,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2027 Rebuttal Deadline
 DTSTART;TZID="UTC-12:00":20261118T235959
 DTEND;TZID="UTC-12:00":20261119T000059
-DTSTAMP:20261226T065947Z
-UID:2e633d67-6d80-464e-ad38-b510cde321ce
+DTSTAMP:20261227T065255Z
+UID:956e9fef-99a1-4c24-8414-3f104ed7ab53
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 26-28\, 2027\n📍 Location: San Francisco\, CA\, USA\n⏰ Ori
  ginal Deadline (AoE): 2026-11-18 23:59:59\nCategory: 人工智能 (AI)\nCC
@@ -3053,8 +3067,8 @@ BEGIN:VEVENT
 SUMMARY:ICLR 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20261216T235959
 DTEND;TZID="UTC-12:00":20261217T000059
-DTSTAMP:20261226T065947Z
-UID:f5f3f252-ba10-4b86-a492-fc297832ae7f
+DTSTAMP:20261227T065255Z
+UID:54ac10d3-d64c-4606-8446-d42a21e3da2b
 DESCRIPTION:International Conference on Learning Representations\n🗓️ 
  Date: April 26-28\, 2027\n📍 Location: San Francisco\, CA\, USA\n⏰ Ori
  ginal Deadline (AoE): 2026-12-16 23:59:59\nCategory: 人工智能 (AI)\nCC
@@ -3076,8 +3090,8 @@ BEGIN:VEVENT
 SUMMARY:ICMLA 2022 Paper Deadline [Main Conference Papers DDL.]
 DTSTART;TZID="UTC-05:00":20220718T235959
 DTEND;TZID="UTC-05:00":20220719T000059
-DTSTAMP:20261226T065947Z
-UID:45ea4908-b049-4a12-b310-dde449a3f606
+DTSTAMP:20261227T065255Z
+UID:95dfdc1d-e50d-4e7f-ba41-80bb4f7e213f
 DESCRIPTION:International Conference on Machine Learning and Applications
  \n🗓️ Date: December 12-14\, 2022\n📍 Location: Atlantis Hotel\, Bah
  amas\n⏰ Original Deadline (UTC-5): 2022-07-18 23:59:59\nCategory: 人工
@@ -3090,8 +3104,8 @@ BEGIN:VEVENT
 SUMMARY:ICML 2021 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20210128T235959
 DTEND;TZID="UTC-12:00":20210129T000059
-DTSTAMP:20261226T065947Z
-UID:c6b77ebc-f7c3-48f5-9698-80cd7a7ee136
+DTSTAMP:20261227T065255Z
+UID:c07d94f7-43d1-4a67-854f-c71d511f903d
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 18-24\, 2021\n📍 Location: Virtual conference\n⏰ Original Deadline 
  (UTC-12): 2021-01-28 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A
@@ -3104,8 +3118,8 @@ BEGIN:VEVENT
 SUMMARY:ICML 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20210204T235959
 DTEND;TZID="UTC-12:00":20210205T000059
-DTSTAMP:20261226T065947Z
-UID:2d7a5c43-9ab0-4d3e-bfa5-e6c0e381ce22
+DTSTAMP:20261227T065255Z
+UID:3fc81013-b1f4-41b1-a282-7d95c1deb01a
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 18-24\, 2021\n📍 Location: Virtual conference\n⏰ Original Deadline 
  (UTC-12): 2021-02-04 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A
@@ -3119,8 +3133,8 @@ SUMMARY:ICML 2022 Abstract Deadline [Mandatory abstract deadline on Jan 20
  \, 2022.]
 DTSTART;TZID="UTC-12:00":20220120T235959
 DTEND;TZID="UTC-12:00":20220121T000059
-DTSTAMP:20261226T065947Z
-UID:febd63ae-22d3-4f14-9f6e-336bf6ed98c9
+DTSTAMP:20261227T065255Z
+UID:71e44fb0-6b8f-462a-be07-72327b5936e9
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 17-23\, 2022\n📍 Location: Baltimore\, Maryland USA\n⏰ Original Dea
  dline (UTC-12): 2022-01-20 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, 
@@ -3134,8 +3148,8 @@ SUMMARY:ICML 2022 Paper Deadline [Mandatory abstract deadline on Jan 20\,
  2022.]
 DTSTART;TZID="UTC-12:00":20220127T235959
 DTEND;TZID="UTC-12:00":20220128T000059
-DTSTAMP:20261226T065947Z
-UID:bed2e02b-7551-4e76-8a64-52e7adb8141e
+DTSTAMP:20261227T065255Z
+UID:a3ac61af-e896-4f1c-a9e5-2764494e62cb
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 17-23\, 2022\n📍 Location: Baltimore\, Maryland USA\n⏰ Original Dea
  dline (UTC-12): 2022-01-27 23:59:59\nCategory: 人工智能 (AI)\nCCF A\, 
@@ -3149,8 +3163,8 @@ SUMMARY:ICML 2023 Paper Deadline [Single paper deadline at 15:00 EST\; no
  separate abstract deadline.]
 DTSTART;TZID="UTC-12:00":20230126T075959
 DTEND;TZID="UTC-12:00":20230126T080059
-DTSTAMP:20261226T065947Z
-UID:ddda743d-daaf-47b7-b8e7-67702c7f7f5b
+DTSTAMP:20261227T065255Z
+UID:49a0f742-b1fc-4d95-9e35-6bf5f3a813cf
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 23-29\, 2023\n📍 Location: Hawaii Convention Center\,Hawaii\, USA\n
  ⏰ Original Deadline (UTC-12): 2023-01-26 07:59:59\nCategory: 人工智
@@ -3164,8 +3178,8 @@ SUMMARY:ICML 2024 Paper Deadline [Paper Submissions Open on OpenReview Jan
   09 2024 02:00 PM UTC]
 DTSTART;TZID="UTC-12:00":20240201T235959
 DTEND;TZID="UTC-12:00":20240202T000059
-DTSTAMP:20261226T065947Z
-UID:2cf96bc8-30dd-4b38-bfa9-ca0140edd9ab
+DTSTAMP:20261227T065255Z
+UID:b2c4256e-c2ba-4d18-b880-0183c856a12f
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 21-27\, 2024\n📍 Location: Messe Wien Exhibition Congress Center\, Vi
  enna\, Austria\n⏰ Original Deadline (UTC-12): 2024-02-01 23:59:59\nCateg
@@ -3179,8 +3193,8 @@ SUMMARY:ICML 2025 Abstract Deadline [Paper Submissions Open on OpenReview
  Jan 08 2025 11:59 PM UTC]
 DTSTART;TZID="UTC-12:00":20250123T235959
 DTEND;TZID="UTC-12:00":20250124T000059
-DTSTAMP:20261226T065947Z
-UID:67bb8680-3b11-4194-afdf-ae87237273b1
+DTSTAMP:20261227T065255Z
+UID:55093764-8006-4506-9af8-60b09747842c
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 13-19\, 2025\n📍 Location: Vancouver Convention Center\, Vancouver\, 
  Canada\n⏰ Original Deadline (UTC-12): 2025-01-23 23:59:59\nCategory: 人
@@ -3194,8 +3208,8 @@ SUMMARY:ICML 2025 Paper Deadline [Paper Submissions Open on OpenReview Jan
   08 2025 11:59 PM UTC]
 DTSTART;TZID="UTC-12:00":20250130T235959
 DTEND;TZID="UTC-12:00":20250131T000059
-DTSTAMP:20261226T065947Z
-UID:e997b17e-dfcc-42f6-a740-24afac3fd0f2
+DTSTAMP:20261227T065255Z
+UID:3410b9b6-6105-4b9d-a2ac-b62e3f436612
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 13-19\, 2025\n📍 Location: Vancouver Convention Center\, Vancouver\, 
  Canada\n⏰ Original Deadline (UTC-12): 2025-01-30 23:59:59\nCategory: 人
@@ -3209,8 +3223,8 @@ SUMMARY:ICML 2026 Abstract Deadline [Paper Submissions Open on OpenReview
  Jan 08 2026 12:00AM UTC-0]
 DTSTART:20260124T115959Z
 DTEND:20260124T120059Z
-DTSTAMP:20261226T065947Z
-UID:d01a7ee5-877e-4c23-9eff-100ba70c1408
+DTSTAMP:20261227T065255Z
+UID:90216f0e-55ed-4776-b88a-7cd109c723f0
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 6-11\, 2026\n📍 Location: Seoul\, Korea\n⏰ Original Deadline (UTC+0
  ): 2026-01-24 11:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THC
@@ -3224,8 +3238,8 @@ SUMMARY:ICML 2026 Paper Deadline [Paper Submissions Open on OpenReview Jan
   08 2026 12:00AM UTC-0]
 DTSTART:20260129T115959Z
 DTEND:20260129T120059Z
-DTSTAMP:20261226T065947Z
-UID:00160a13-acd2-480c-85f9-528c29c3fb79
+DTSTAMP:20261227T065255Z
+UID:9eeaa24b-c60f-435a-84bd-473037df957e
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Ju
  ly 6-11\, 2026\n📍 Location: Seoul\, Korea\n⏰ Original Deadline (UTC+0
  ): 2026-01-29 11:59:59\nCategory: 人工智能 (AI)\nCCF A\, CORE A*\, THC
@@ -3238,8 +3252,8 @@ BEGIN:VEVENT
 SUMMARY:ICML 2027 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20270114T235959
 DTEND;TZID="UTC-12:00":20270115T000059
-DTSTAMP:20261226T065947Z
-UID:8602669f-08de-4ee3-a692-5defbb178593
+DTSTAMP:20261227T065255Z
+UID:719bc373-10e1-40c9-b991-37ea2547580c
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Au
  gust 2-4\, 2027\n📍 Location: Riocentro\, Rio de Janeiro\, Brazil\n⏰ O
  riginal Deadline (AoE): 2027-01-14 23:59:59\nCategory: 人工智能 (AI)\n
@@ -3252,8 +3266,8 @@ BEGIN:VEVENT
 SUMMARY:ICML 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20270122T235959
 DTEND;TZID="UTC-12:00":20270123T000059
-DTSTAMP:20261226T065947Z
-UID:3ebbbc72-1ab2-4770-b4fa-93ca4051fd89
+DTSTAMP:20261227T065255Z
+UID:180fbe1f-60f1-4153-91b3-d21489f47336
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Au
  gust 2-4\, 2027\n📍 Location: Riocentro\, Rio de Janeiro\, Brazil\n⏰ O
  riginal Deadline (AoE): 2027-01-22 23:59:59\nCategory: 人工智能 (AI)\n
@@ -3266,8 +3280,8 @@ BEGIN:VEVENT
 SUMMARY:ICML 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20270503T235959
 DTEND;TZID="UTC-12:00":20270504T000059
-DTSTAMP:20261226T065947Z
-UID:f59e0033-c12d-43c3-aaec-d3413c1bdd54
+DTSTAMP:20261227T065255Z
+UID:07da4802-88a7-4d93-a953-6d6eb2044d15
 DESCRIPTION:International Conference on Machine Learning\n🗓️ Date: Au
  gust 2-4\, 2027\n📍 Location: Riocentro\, Rio de Janeiro\, Brazil\n⏰ O
  riginal Deadline (AoE): 2027-05-03 23:59:59\nCategory: 人工智能 (AI)\n
@@ -3280,8 +3294,8 @@ BEGIN:VEVENT
 SUMMARY:ICMR 2021 Paper Deadline
 DTSTART;TZID="UTC-08:00":20210303T235959
 DTEND;TZID="UTC-08:00":20210304T000059
-DTSTAMP:20261226T065947Z
-UID:b30cfe46-c12f-437a-b2c0-903e9988d268
+DTSTAMP:20261227T065255Z
+UID:feb4dbba-5154-42a1-8e80-f9615af96bf2
 DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n
  🗓️ Date: November 17-19\, 2021\n📍 Location: Virtual\n⏰ Original 
  Deadline (UTC-8): 2021-03-03 23:59:59\nCategory: 计算机图形学与多
@@ -3294,8 +3308,8 @@ BEGIN:VEVENT
 SUMMARY:ICMR 2022 Paper Deadline
 DTSTART;TZID="UTC-12:00":20220130T235959
 DTEND;TZID="UTC-12:00":20220131T000059
-DTSTAMP:20261226T065947Z
-UID:eb3bb4d9-d128-4cef-916a-95412b1758f3
+DTSTAMP:20261227T065255Z
+UID:4fd5c93f-c1d7-45e7-8b4e-dc4515d3e577
 DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n
  🗓️ Date: June 27-30\, 2022\n📍 Location: Newark\, NJ\, USA and Onli
  ne\n⏰ Original Deadline (AoE): 2022-01-30 23:59:59\nCategory: 计算机
@@ -3308,8 +3322,8 @@ BEGIN:VEVENT
 SUMMARY:ICMR 2023 Paper Deadline
 DTSTART;TZID="UTC-12:00":20230212T235959
 DTEND;TZID="UTC-12:00":20230213T000059
-DTSTAMP:20261226T065947Z
-UID:1f0eefc5-c9ed-43c3-9350-c8b7dcb803b4
+DTSTAMP:20261227T065255Z
+UID:7fb70942-b2f1-49b3-92f3-773dcf5e4c70
 DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n
  🗓️ Date: June 13-15\, 2023\n📍 Location: Thessaloniki\, Greece\n⏰
   Original Deadline (UTC-12): 2023-02-12 23:59:59\nCategory: 计算机图
@@ -3322,8 +3336,8 @@ BEGIN:VEVENT
 SUMMARY:ICMR 2024 Paper Deadline
 DTSTART;TZID="UTC-12:00":20240216T235959
 DTEND;TZID="UTC-12:00":20240217T000059
-DTSTAMP:20261226T065947Z
-UID:4575d2e9-dcd6-40c0-a641-02fd1eb8622d
+DTSTAMP:20261227T065255Z
+UID:c44c0897-fd17-4a0e-b925-36f13e88e8bb
 DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n
  🗓️ Date: June 11-13\, 2024\n📍 Location: Phuket\, Thailand\n⏰ Ori
  ginal Deadline (UTC-12): 2024-02-16 23:59:59\nCategory: 计算机图形学
@@ -3336,8 +3350,8 @@ BEGIN:VEVENT
 SUMMARY:ICMR 2025 Paper Deadline
 DTSTART;TZID="UTC-12:00":20250223T235959
 DTEND;TZID="UTC-12:00":20250224T000059
-DTSTAMP:20261226T065947Z
-UID:c336a2d4-20bc-4f61-ae3a-5929bba56d66
+DTSTAMP:20261227T065255Z
+UID:1dbc4c6e-85e1-4b63-a2d8-4d8c5731264a
 DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n
  🗓️ Date: July 1-3\, 2025\n📍 Location: Chicago\, USA\n⏰ Original 
  Deadline (UTC-12): 2025-02-23 23:59:59\nCategory: 计算机图形学与多
@@ -3350,8 +3364,8 @@ BEGIN:VEVENT
 SUMMARY:ICMR 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20260213T235959
 DTEND;TZID="UTC-12:00":20260214T000059
-DTSTAMP:20261226T065947Z
-UID:340e5b02-47cc-4817-901e-eaa02229b173
+DTSTAMP:20261227T065255Z
+UID:28070e09-4c12-4178-bb9a-6cebd6ca4367
 DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n
  🗓️ Date: June 17-19\, 2026\n📍 Location: Amsterdam\, Netherlands\n
  ⏰ Original Deadline (UTC-12): 2026-02-13 23:59:59\nCategory: 计算机
@@ -3364,8 +3378,8 @@ BEGIN:VEVENT
 SUMMARY:ICMR 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20270131T235959
 DTEND;TZID="UTC-12:00":20270201T000059
-DTSTAMP:20261226T065947Z
-UID:909bf66c-28da-41aa-9069-be564c0eb82f
+DTSTAMP:20261227T065255Z
+UID:b227a84c-2e95-4796-b520-6ff3e83622a7
 DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n
  🗓️ Date: June 7-10\, 2027\n📍 Location: Singapore\n⏰ Original Dea
  dline (UTC-12): 2027-01-31 23:59:59\nCategory: 计算机图形学与多媒
@@ -3378,8 +3392,8 @@ BEGIN:VEVENT
 SUMMARY:ICMR 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20270401T235959
 DTEND;TZID="UTC-12:00":20270402T000059
-DTSTAMP:20261226T065947Z
-UID:f642b673-2628-40fa-89a6-981b7ef5975e
+DTSTAMP:20261227T065255Z
+UID:f03cd2b2-982a-4203-90ae-a2a703a3e0ea
 DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n
  🗓️ Date: June 7-10\, 2027\n📍 Location: Singapore\n⏰ Original Dea
  dline (UTC-12): 2027-04-01 23:59:59\nCategory: 计算机图形学与多媒
@@ -3392,8 +3406,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2021 Paper Deadline
 DTSTART;TZID="UTC-08:00":20201213T235959
 DTEND;TZID="UTC-08:00":20201214T000059
-DTSTAMP:20261226T065947Z
-UID:8a9c4057-43fa-4b14-9f6c-a94d299e8e81
+DTSTAMP:20261227T065255Z
+UID:c1ef57f9-1670-4e5e-8d7e-03021001601a
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: July 6-8\, 2021\n📍 Location: Online\n⏰ Original Deadline (U
  TC-8): 2020-12-13 23:59:59\nCategory: 计算机图形学与多媒体 (CG)
@@ -3406,8 +3420,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2022 Paper Deadline
 DTSTART;TZID="UTC-08:00":20211222T235959
 DTEND;TZID="UTC-08:00":20211223T000059
-DTSTAMP:20261226T065947Z
-UID:583d657d-6040-455c-9dec-30c6d6656875
+DTSTAMP:20261227T065255Z
+UID:4d860893-7365-4068-8581-d2147480af83
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: July 19-21\, 2022\n📍 Location: Taipei\, Taiwan\, China\n⏰ O
  riginal Deadline (UTC-8): 2021-12-22 23:59:59\nCategory: 计算机图形
@@ -3420,8 +3434,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2023 Paper Deadline
 DTSTART;TZID="UTC-08:00":20221222T235959
 DTEND;TZID="UTC-08:00":20221223T000059
-DTSTAMP:20261226T065947Z
-UID:71d6f385-2d78-4c80-94d3-4f85d35c14fc
+DTSTAMP:20261227T065255Z
+UID:e7a0639c-26b4-428e-88e4-d6853d5260f5
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: July 11-14\, 2023\n📍 Location: Brisbane\, Australia\n⏰ Orig
  inal Deadline (UTC-8): 2022-12-22 23:59:59\nCategory: 计算机图形学
@@ -3434,8 +3448,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2024 Paper Deadline
 DTSTART:20231230T235959Z
 DTEND:20231231T000059Z
-DTSTAMP:20261226T065947Z
-UID:8e48640a-31ce-4f51-ba5c-805a7238472c
+DTSTAMP:20261227T065255Z
+UID:e61f6e90-a488-471c-b48f-4cf0990dc122
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: July 16-18\, 2024\n📍 Location: Niagara Falls\, ON\, Canada\n
  ⏰ Original Deadline (UTC+0): 2023-12-30 23:59:59\nCategory: 计算机图
@@ -3448,8 +3462,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2025 Paper Deadline
 DTSTART:20241223T235959Z
 DTEND:20241224T000059Z
-DTSTAMP:20261226T065947Z
-UID:b44683c4-603c-4bbd-863c-6b57407f5740
+DTSTAMP:20261227T065255Z
+UID:e13e845d-585c-43ef-b900-5f816129ebf0
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: June 30 - July 4\, 2025\n📍 Location: Nantes\, France\n⏰ Ori
  ginal Deadline (UTC+0): 2024-12-23 23:59:59\nCategory: 计算机图形学
@@ -3462,8 +3476,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20251231T235959
 DTEND;TZID="UTC-12:00":20260101T000059
-DTSTAMP:20261226T065947Z
-UID:a0f512f3-2dc1-4b02-93e0-8f6ec987b005
+DTSTAMP:20261227T065255Z
+UID:2a65feb8-d600-4eed-9da3-9b47ef2a002f
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: July 5-9\, 2026\n📍 Location: Bangkok\, Thailand\n⏰ Original
   Deadline (UTC-12): 2025-12-31 23:59:59\nCategory: 计算机图形学与
@@ -3476,8 +3490,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20270110T235959
 DTEND;TZID="UTC-12:00":20270111T000059
-DTSTAMP:20261226T065947Z
-UID:0d684ccb-640d-4a06-beaf-480645beca2e
+DTSTAMP:20261227T065255Z
+UID:8e5201ba-63fc-48bb-aa0f-456fa67804cc
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: July 13-17\, 2027\n📍 Location: Xiamen\, China\n⏰ Original D
  eadline (AoE): 2027-01-10 23:59:59\nCategory: 计算机图形学与多媒
@@ -3490,8 +3504,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2027 Rebuttal Deadline
 DTSTART;TZID="UTC-12:00":20270304T235959
 DTEND;TZID="UTC-12:00":20270305T000059
-DTSTAMP:20261226T065947Z
-UID:c82f0ffd-059b-4262-a839-eb53e3384140
+DTSTAMP:20261227T065255Z
+UID:bd6e318b-ccd8-47e1-adc9-ef766c2d0a60
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: July 13-17\, 2027\n📍 Location: Xiamen\, China\n⏰ Original D
  eadline (AoE): 2027-03-04 23:59:59\nCategory: 计算机图形学与多媒
@@ -3504,8 +3518,8 @@ BEGIN:VEVENT
 SUMMARY:ICME 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20270324T235959
 DTEND;TZID="UTC-12:00":20270325T000059
-DTSTAMP:20261226T065947Z
-UID:93d0d0a6-a179-4369-b3e2-f10836d30970
+DTSTAMP:20261227T065255Z
+UID:0abc5c0c-dfa4-4d7d-b076-3ce997d20bbf
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
  ️ Date: July 13-17\, 2027\n📍 Location: Xiamen\, China\n⏰ Original D
  eadline (AoE): 2027-03-24 23:59:59\nCategory: 计算机图形学与多媒
@@ -3518,8 +3532,8 @@ BEGIN:VEVENT
 SUMMARY:ICASSP 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20201021T235959
 DTEND;TZID="UTC-12:00":20201022T000059
-DTSTAMP:20261226T065947Z
-UID:12c50697-beea-47b5-82d3-25baede3f9ff
+DTSTAMP:20261227T065255Z
+UID:9a0a9b5c-9eb5-436c-a5c9-9f3061043a67
 DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
  al Processing\n🗓️ Date: June 8-11\, 2021\n📍 Location: Online\n⏰ 
  Original Deadline (AoE): 2020-10-21 23:59:59\nCategory: 计算机图形学
@@ -3533,8 +3547,8 @@ BEGIN:VEVENT
 SUMMARY:ICASSP 2022 Paper Deadline
 DTSTART:20211006T235959Z
 DTEND:20211007T000059Z
-DTSTAMP:20261226T065947Z
-UID:94350716-e590-48ea-be54-fa1479ae6e57
+DTSTAMP:20261227T065255Z
+UID:cb5bdb09-58a8-4323-8271-2d50b3836ff0
 DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
  al Processing\n🗓️ Date: May 7-13 (Virtual) and May 24-27 (In-person)
  \, 2022\n📍 Location: Singapore and Online\n⏰ Original Deadline (UTC+0
@@ -3548,8 +3562,8 @@ BEGIN:VEVENT
 SUMMARY:ICASSP 2023 Paper Deadline
 DTSTART;TZID="UTC-12:00":20221026T235959
 DTEND;TZID="UTC-12:00":20221027T000059
-DTSTAMP:20261226T065947Z
-UID:0a5dbd07-dcf0-4ed3-b2b0-ebfc664a5288
+DTSTAMP:20261227T065255Z
+UID:77c04ee8-0833-4887-bf78-a0aae4a6cc19
 DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
  al Processing\n🗓️ Date: June 6-9\, 2023\n📍 Location: Rhodes Island
  \, Greece\n⏰ Original Deadline (UTC-12): 2022-10-26 23:59:59\nCategory: 
@@ -3563,8 +3577,8 @@ BEGIN:VEVENT
 SUMMARY:ICASSP 2024 Paper Deadline
 DTSTART;TZID="UTC-12:00":20230906T235959
 DTEND;TZID="UTC-12:00":20230907T000059
-DTSTAMP:20261226T065947Z
-UID:1332f50f-008e-4019-b67b-b51c8d25219c
+DTSTAMP:20261227T065255Z
+UID:90ba7126-299f-47eb-8e3b-0ad962bd379a
 DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
  al Processing\n🗓️ Date: April 15-19\, 2024\n📍 Location: COEX\, Seo
  ul\, Korea\n⏰ Original Deadline (UTC-12): 2023-09-06 23:59:59\nCategory:
@@ -3578,8 +3592,8 @@ BEGIN:VEVENT
 SUMMARY:ICASSP 2025 Paper Deadline
 DTSTART;TZID="UTC-08:00":20240909T235959
 DTEND;TZID="UTC-08:00":20240910T000059
-DTSTAMP:20261226T065947Z
-UID:ddc8d5b6-d93e-4339-ac1a-f03033f7435a
+DTSTAMP:20261227T065255Z
+UID:0d92a695-b177-4598-9819-2f1bf142379d
 DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
  al Processing\n🗓️ Date: April 8-11\, 2025\n📍 Location: Hyderabad\,
   India\n⏰ Original Deadline (UTC-8): 2024-09-09 23:59:59\nCategory: 计
@@ -3593,8 +3607,8 @@ BEGIN:VEVENT
 SUMMARY:ICASSP 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20250917T235959
 DTEND;TZID="UTC-12:00":20250918T000059
-DTSTAMP:20261226T065947Z
-UID:adedab68-2d13-4440-88a8-dd39f316db1f
+DTSTAMP:20261227T065255Z
+UID:b0e54765-a281-452a-8b97-e76ccc143bf6
 DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
  al Processing\n🗓️ Date: May 5-8\, 2026\n📍 Location: Barcelona\, Sp
  ain\n⏰ Original Deadline (UTC-12): 2025-09-17 23:59:59\nCategory: 计算
@@ -3608,8 +3622,8 @@ BEGIN:VEVENT
 SUMMARY:ICASSP 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20260923T235959
 DTEND;TZID="UTC-12:00":20260924T000059
-DTSTAMP:20261226T065947Z
-UID:1b51aa1f-c913-4954-9315-a2637d6bfc1d
+DTSTAMP:20261227T065255Z
+UID:bb0c710f-cabb-4098-bd52-38d3fc202a07
 DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
  al Processing\n🗓️ Date: May 16-21\, 2027\n📍 Location: Toronto\, Ca
  nada\n⏰ Original Deadline (UTC-12): 2026-09-23 23:59:59\nCategory: 计
@@ -3623,8 +3637,8 @@ BEGIN:VEVENT
 SUMMARY:ICASSP 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20270113T235959
 DTEND;TZID="UTC-12:00":20270114T000059
-DTSTAMP:20261226T065947Z
-UID:691ca428-b147-4711-869f-cfe502f4464e
+DTSTAMP:20261227T065255Z
+UID:adf42c55-4ee6-4def-a985-3ae6ad1a44d6
 DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
  al Processing\n🗓️ Date: May 16-21\, 2027\n📍 Location: Toronto\, Ca
  nada\n⏰ Original Deadline (UTC-12): 2027-01-13 23:59:59\nCategory: 计
@@ -3638,8 +3652,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2021 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20201012T235959
 DTEND;TZID="UTC-12:00":20201013T000059
-DTSTAMP:20261226T065947Z
-UID:df15db91-5f3f-4b6c-a03a-463111c7b2d9
+DTSTAMP:20261227T065255Z
+UID:9653e5ed-d141-4a2c-857c-0aa58c340bd8
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: April 
  19-23\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (AoE): 2020-10
  -12 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A*\, THCPL
@@ -3652,8 +3666,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2021 Paper Deadline
 DTSTART;TZID="UTC-12:00":20201019T235959
 DTEND;TZID="UTC-12:00":20201020T000059
-DTSTAMP:20261226T065947Z
-UID:edbcccd6-bbc4-4b2a-8bf9-cc64b3b33184
+DTSTAMP:20261227T065255Z
+UID:1ada3ad1-aa6e-40ca-8cbc-b70f1c3f55b5
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: April 
  19-23\, 2021\n📍 Location: Virtual\n⏰ Original Deadline (AoE): 2020-10
  -19 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A*\, THCPL
@@ -3666,8 +3680,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2022 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20211014T235959
 DTEND;TZID="UTC-12:00":20211015T000059
-DTSTAMP:20261226T065947Z
-UID:c322d203-5aed-4c03-b486-b3a251ede7f5
+DTSTAMP:20261227T065255Z
+UID:7db6450e-2af1-4ec9-a6ee-6da428665665
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: April 
  27-29\, 2022\n📍 Location: Virtual\n⏰ Original Deadline (AoE): 2021-10
  -14 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A*\, THCPL
@@ -3680,8 +3694,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2022 Paper Deadline
 DTSTART;TZID="UTC-12:00":20211021T235959
 DTEND;TZID="UTC-12:00":20211022T000059
-DTSTAMP:20261226T065947Z
-UID:1af26815-870a-4697-a4f4-c49132a21996
+DTSTAMP:20261227T065255Z
+UID:fc0b2236-08d7-4dbf-a9de-1b7a50e0d2e4
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: April 
  27-29\, 2022\n📍 Location: Virtual\n⏰ Original Deadline (AoE): 2021-10
  -21 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A*\, THCPL
@@ -3694,8 +3708,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2023 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20221006T235959
 DTEND;TZID="UTC-12:00":20221007T000059
-DTSTAMP:20261226T065947Z
-UID:445c4c63-fb12-4dcd-b379-b764fc1f2248
+DTSTAMP:20261227T065255Z
+UID:746930f6-8a23-4534-b987-bd27fb4a51c0
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: May 2-
  4\, 2023\n📍 Location: Austin\, Texas\, USA\n⏰ Original Deadline (AoE)
  : 2022-10-06 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A
@@ -3708,8 +3722,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2023 Paper Deadline
 DTSTART;TZID="UTC-12:00":20221013T235959
 DTEND;TZID="UTC-12:00":20221014T000059
-DTSTAMP:20261226T065947Z
-UID:4b856805-05bf-41ec-92f1-92b612b0eb8f
+DTSTAMP:20261227T065255Z
+UID:e12fa4c8-ff82-474b-82b9-d6c8777a3145
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: May 2-
  4\, 2023\n📍 Location: Austin\, Texas\, USA\n⏰ Original Deadline (AoE)
  : 2022-10-13 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A
@@ -3722,8 +3736,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2024 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20231005T235959
 DTEND;TZID="UTC-12:00":20231006T000059
-DTSTAMP:20261226T065947Z
-UID:107d4308-e3ad-48d8-aaa3-9b36110691db
+DTSTAMP:20261227T065255Z
+UID:f35b1c6c-d2ca-4517-91fc-96c854ee1ccb
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: May 15
  -17\, 2024\n📍 Location: Singapore\n⏰ Original Deadline (AoE): 2023-10
  -05 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A*\, THCPL
@@ -3736,8 +3750,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2024 Paper Deadline
 DTSTART;TZID="UTC-12:00":20231012T235959
 DTEND;TZID="UTC-12:00":20231013T000059
-DTSTAMP:20261226T065947Z
-UID:ba342cc4-c087-48e5-98dc-cece2785a7bf
+DTSTAMP:20261227T065255Z
+UID:2efbb7b5-4803-43d8-b7f8-21160826e52c
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: May 15
  -17\, 2024\n📍 Location: Singapore\n⏰ Original Deadline (AoE): 2023-10
  -12 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A*\, THCPL
@@ -3750,8 +3764,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2025 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20241007T235959
 DTEND;TZID="UTC-12:00":20241008T000059
-DTSTAMP:20261226T065947Z
-UID:980f3f0f-d8f0-43f8-8ed8-195e9e7500ad
+DTSTAMP:20261227T065255Z
+UID:c8de9ab1-1b45-4bef-af16-efccda47dbb5
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: April 
  30 - May 2\, 2025\n📍 Location: Sydney\, Australia\n⏰ Original Deadlin
  e (AoE): 2024-10-07 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\,
@@ -3764,8 +3778,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2025 Paper Deadline
 DTSTART;TZID="UTC-12:00":20241014T235959
 DTEND;TZID="UTC-12:00":20241015T000059
-DTSTAMP:20261226T065947Z
-UID:fcd096f4-8bd0-4ecc-9999-b6719087979e
+DTSTAMP:20261227T065255Z
+UID:0b2cb45b-95b1-4792-beac-679458d23276
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: April 
  30 - May 2\, 2025\n📍 Location: Sydney\, Australia\n⏰ Original Deadlin
  e (AoE): 2024-10-14 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\,
@@ -3778,8 +3792,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2026 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20250930T235959
 DTEND;TZID="UTC-12:00":20251001T000059
-DTSTAMP:20261226T065947Z
-UID:bc9911fb-8419-4f19-8b82-2417aa9e2624
+DTSTAMP:20261227T065255Z
+UID:3f836c94-db70-45fd-ae00-bcef05fa1b21
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: July 1
  -3\, 2026\n📍 Location: Dubaï\, UAE\n⏰ Original Deadline (AoE): 2025-
  09-30 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A*\, THC
@@ -3792,8 +3806,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2026 Paper Deadline
 DTSTART;TZID="UTC-12:00":20251007T235959
 DTEND;TZID="UTC-12:00":20251008T000059
-DTSTAMP:20261226T065947Z
-UID:267a6234-a06a-4df4-a0dc-6b9d1f462e83
+DTSTAMP:20261227T065255Z
+UID:d358f25e-8320-40da-85d9-326fb42a7434
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: July 1
  -3\, 2026\n📍 Location: Dubaï\, UAE\n⏰ Original Deadline (AoE): 2025-
  10-07 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A*\, THC
@@ -3806,8 +3820,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2027 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20261018T235959
 DTEND;TZID="UTC-12:00":20261019T000059
-DTSTAMP:20261226T065947Z
-UID:f031be18-623f-4a14-87e6-39f23080d0b5
+DTSTAMP:20261227T065255Z
+UID:2d5be97b-ab0c-410b-9d5c-5a14388dac8d
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: May 10
   - 14\, 2027\n📍 Location: Dublin\, Ireland\n⏰ Original Deadline (AoE)
  : 2026-10-18 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A
@@ -3820,8 +3834,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2027 Paper Deadline
 DTSTART;TZID="UTC-12:00":20261025T235959
 DTEND;TZID="UTC-12:00":20261026T000059
-DTSTAMP:20261226T065947Z
-UID:0d3e0508-271c-4323-8406-0558ce1ea199
+DTSTAMP:20261227T065255Z
+UID:aeba7687-4733-41c8-b1e6-84a71eca3ce8
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: May 10
   - 14\, 2027\n📍 Location: Dublin\, Ireland\n⏰ Original Deadline (AoE)
  : 2026-10-25 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A
@@ -3834,8 +3848,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2027 Rebuttal Deadline
 DTSTART;TZID="UTC-12:00":20261220T235959
 DTEND;TZID="UTC-12:00":20261221T000059
-DTSTAMP:20261226T065947Z
-UID:60136939-eec5-472f-af69-d6cfe1511420
+DTSTAMP:20261227T065255Z
+UID:59794f25-b6cf-4220-a482-c588b4daa521
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: May 10
   - 14\, 2027\n📍 Location: Dublin\, Ireland\n⏰ Original Deadline (AoE)
  : 2026-12-20 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A
@@ -3848,8 +3862,8 @@ BEGIN:VEVENT
 SUMMARY:WWW 2027 Decision Notification
 DTSTART;TZID="UTC-12:00":20270104T235959
 DTEND;TZID="UTC-12:00":20270105T000059
-DTSTAMP:20261226T065947Z
-UID:83ab8e66-20a6-47b9-a2d3-e6d23d90805b
+DTSTAMP:20261227T065255Z
+UID:59d27202-ba3d-45d9-b4c1-e56c9be0ec58
 DESCRIPTION:International World Wide Web Conferences\n🗓️ Date: May 10
   - 14\, 2027\n📍 Location: Dublin\, Ireland\n⏰ Original Deadline (AoE)
  : 2027-01-04 23:59:59\nCategory: 交叉/综合/新兴 (MX)\nCCF A\, CORE A
